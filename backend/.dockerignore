@@ -1,0 +1,12 @@
+*
+!requirements*.txt
+!api/
+!api/**
+!tests/
+!tests/**
+**/__pycache__/
+**/*.pyc
+**/.env
+**/*.key
+**/*.pem
+**/*.p12

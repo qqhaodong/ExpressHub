@@ -1,0 +1,21 @@
+# 场景 A，仅 Linux 宿主机 MySQL。初始化同一份 docs/database/schema.sql 后提供 .env。
+name: express-hub
+services:
+  express-api:
+    build: .
+    image: express-hub-api:1.0
+    container_name: express-api
+    restart: always
+    network_mode: host
+    volumes:
+      - ./ssl:/ssl:ro
+    environment:
+      DATABASE_URL: "mysql+pymysql://express_app:${DB_PASSWORD:?Missing DB password}@127.0.0.1:3306/express_hub?charset=utf8mb4"
+      API_SECRET_KEY: ${API_SECRET_KEY:?Missing API key}
+      ALLOWED_OWNER_KEYS: ${ALLOWED_OWNER_KEYS:-}
+      TLS_REVISION: ${TLS_REVISION:-initial}
+      RATE_PER_SECOND: ${RATE_PER_SECOND:-10}
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: ["/tmp:size=8m,noexec,nosuid"]

@@ -1,0 +1,5 @@
+fastapi==0.170.7
+uvicorn==0.58.0
+SQLAlchemy==2.0.55
+PyMySQL[rsa]==1.2.4
+pydantic==2.14.4
