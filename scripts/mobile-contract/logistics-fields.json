@@ -1,0 +1,170 @@
+{
+  "tracking": [
+    "waybillNo",
+    "waybillCode",
+    "waybillNumber",
+    "waybillSn",
+    "expressNo",
+    "expressSn",
+    "expressNumber",
+    "expressCode",
+    "logisticsNo",
+    "logisticsCode",
+    "logisticsNumber",
+    "trackingNo",
+    "trackingNumber",
+    "mailNo",
+    "postNo",
+    "outShipNo",
+    "deliveryNo",
+    "outSid",
+    "运单号",
+    "快递单号",
+    "物流单号"
+  ],
+  "status": [
+    "logisticsStatusDesc",
+    "waybillStatusName",
+    "expressStatusDesc",
+    "logisticsStatusName",
+    "deliveryStatusDesc",
+    "statusDesc",
+    "statusName",
+    "statusText",
+    "stateName",
+    "最新状态",
+    "logisticsStatus",
+    "status"
+  ],
+  "code": [
+    "pickupCode",
+    "takeCode",
+    "stationCode",
+    "fetchCode",
+    "取件码"
+  ],
+  "courier": [
+    "expressCompanyName",
+    "logisticsCompanyName",
+    "companyName",
+    "expressName",
+    "carrierName",
+    "deliveryCompany",
+    "expressCompany",
+    "courier",
+    "快递公司"
+  ],
+  "title": [
+    "skuName",
+    "goodsName",
+    "itemTitle",
+    "productName",
+    "goodsTitle",
+    "title",
+    "商品名"
+  ],
+  "shop": [
+    "shopName",
+    "mallName",
+    "sellerNick",
+    "storeName"
+  ],
+  "location": [
+    "stationName",
+    "pickupLocation",
+    "pickUpAddress",
+    "lastNodeName",
+    "locationName",
+    "postStationName",
+    "自提点"
+  ],
+  "address": [
+    "stationAddress",
+    "pickupAddress",
+    "locationAddr",
+    "stationAddr",
+    "取件地址"
+  ],
+  "phone": [
+    "receiverMobile",
+    "receiverPhone",
+    "mobileMask",
+    "phoneTail",
+    "consigneePhone",
+    "consigneeMobile",
+    "phoneEnd",
+    "收件人尾号"
+  ],
+  "eta": [
+    "etaText",
+    "expectTime",
+    "estimatedDeliveryTime",
+    "promiseTime",
+    "预计送达"
+  ],
+  "pickedAt": [
+    "signTime",
+    "signedTime",
+    "pickedAt",
+    "finishTime"
+  ],
+  "traceKeys": [
+    "traces",
+    "traceList",
+    "trackList",
+    "logisticsDetailList",
+    "logisticsNodes",
+    "routeList",
+    "details",
+    "progressList",
+    "steps",
+    "routes",
+    "transitStepInfo",
+    "orderTrack",
+    "traceInfoList"
+  ],
+  "traceText": [
+    "content",
+    "desc",
+    "description",
+    "message",
+    "context",
+    "traceText",
+    "statusDesc",
+    "opeRemark",
+    "text",
+    "info",
+    "opeTitle"
+  ],
+  "traceTime": [
+    "time",
+    "operateTime",
+    "acceptTime",
+    "timeStr",
+    "statusTime",
+    "opeTime"
+  ],
+  "parts": [
+    "waybillInfo",
+    "expressInfo",
+    "logisticsInfo",
+    "logisticsDetail",
+    "deliveryInfo",
+    "packageInfo",
+    "stationInfo",
+    "pickupInfo",
+    "consigneeInfo",
+    "receiverInfo",
+    "itemInfo",
+    "productInfo",
+    "goodsInfo",
+    "skuInfo",
+    "shopInfo",
+    "traceInfo"
+  ],
+  "operations": [
+    "opeRemark",
+    "opeTitle",
+    "opeTime"
+  ]
+}
