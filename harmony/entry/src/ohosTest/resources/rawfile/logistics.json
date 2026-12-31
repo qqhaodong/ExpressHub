@@ -1,0 +1,43 @@
+{
+  "data": {
+    "orderList": [
+      {
+        "orderId": "IGNORED001",
+        "status": "已签收"
+      },
+      {
+        "logisticsList": [
+          {
+            "waybillCode": "JD0013377",
+            "skuName": "测试商品",
+            "expressCompanyName": "京东物流",
+            "receiverPhone": "13812340037",
+            "logisticsStatusDesc": "已签收",
+            "traceList": [
+              {
+                "time": "2026-01-01 12:01:00",
+                "content": "驿站代收，凭码取件"
+              }
+            ],
+            "pickUpCode": "8-123"
+          }
+        ]
+      },
+      {
+        "express_sn": "YT0013378",
+        "expressName": "圆通速递",
+        "statusName": "派送中",
+        "etaText": "预计明日送达",
+        "receiverPhone": "139****1111"
+      },
+      {
+        "logisticsNo": "ST0013379",
+        "status": "本人签收",
+        "signTime": "2026-01-01 14:00:00"
+      },
+      {
+        "waybillNo": "111"
+      }
+    ]
+  }
+}

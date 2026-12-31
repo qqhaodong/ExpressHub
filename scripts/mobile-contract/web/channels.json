@@ -1,0 +1,47 @@
+{
+  "taobao": {
+    "orders": "https://h5.m.taobao.com/awp/mtb/olist.htm",
+    "alternative": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+    "home": "https://main.m.taobao.com/",
+    "domains": [
+      "taobao.com",
+      "tmall.com",
+      "alipay.com"
+    ],
+    "identity": [
+      "unb",
+      "_nk_"
+    ],
+    "pkg": "com.taobao.taobao",
+    "scheme": "taobao://"
+  },
+  "pdd": {
+    "orders": "https://mobile.pinduoduo.com/orders.html",
+    "alternative": "https://mobile.yangkeduo.com/orders.html",
+    "home": "https://mobile.pinduoduo.com/personal.html",
+    "domains": [
+      "pinduoduo.com",
+      "yangkeduo.com"
+    ],
+    "identity": [
+      "pdd_user_id",
+      "user_id"
+    ],
+    "pkg": "com.xunmeng.pinduoduo",
+    "scheme": "pinduoduo://"
+  },
+  "jd": {
+    "orders": "https://wqs.jd.com/order/orderlist_merge.shtml",
+    "alternative": "https://order.jd.com/center/list.action",
+    "home": "https://m.jd.com/",
+    "domains": [
+      "jd.com"
+    ],
+    "identity": [
+      "pt_pin",
+      "pin"
+    ],
+    "pkg": "com.jingdong.app.mall",
+    "scheme": "openapp.jdmobile://"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "modelVersion": "26.0.0", "description": "快递聚合助手 · HarmonyOS 7",
+  "dependencies": {},
+  "devDependencies": { "@ohos/hypium": "1.0.25" }
+}

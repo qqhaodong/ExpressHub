@@ -1,0 +1,79 @@
+{
+  "shipments": [
+    {
+      "out_sid": "YT700001",
+      "company_name": "圆通速递",
+      "status": "1",
+      "trace_list": {
+        "transit_step_info": [
+          {
+            "status_time": "2026-12-28 10:10:10",
+            "status_desc": "运输中"
+          },
+          {
+            "status_time": "2026-12-30 10:15:00",
+            "status_desc": "菜鸟驿站代收，凭码取件，收件人尾号 9911"
+          }
+        ]
+      }
+    },
+    {
+      "waybill_info": {
+        "waybill_code": "SF700002",
+        "express_company_name": "顺丰速运"
+      },
+      "skuInfo": {
+        "skuName": "组合包裹乙"
+      },
+      "receiverInfo": {
+        "receiver_mobile": "13912345678"
+      },
+      "logisticsInfo": {
+        "statusDesc": "派送中",
+        "eta_text": "预计今天送达"
+      }
+    },
+    {
+      "orderId": "8593125",
+      "statusName": "待收货",
+      "pickupCode": "NOT-A-WAYBILL"
+    },
+    {
+      "waybillNo": "4070301",
+      "status": 34
+    },
+    {
+      "items": [
+        {
+          "waybillCode": "JD700003",
+          "opeTime": "2026-12-28 10:00:00",
+          "opeRemark": "快递员已取件，电话 13823450509"
+        },
+        {
+          "waybillCode": "JD700004",
+          "opeTime": "2026-12-28 11:00:00",
+          "opeRemark": "派送中"
+        },
+        {
+          "waybillCode": "JD700003",
+          "opeTime": "2026-12-29 13:00:00",
+          "opeRemark": "您已取件，本人已签收"
+        }
+      ]
+    },
+    {
+      "waybillInfo": {
+        "waybillNo": "ST700005",
+        "status": "运输中"
+      },
+      "expressInfo": {
+        "waybillNo": "ST700006",
+        "status": "已入柜",
+        "pickupCode": "Z-9"
+      },
+      "stationInfo": {
+        "pickupCode": "OTHER"
+      }
+    }
+  ]
+}

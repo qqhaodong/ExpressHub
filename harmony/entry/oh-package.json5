@@ -1,0 +1,1 @@
+{"name":"entry","version":"1.0.0","description":"快递聚合助手原生客户端","dependencies":{"libexpressocr.so":"file:./src/main/cpp/types/libexpressocr"}}
