@@ -1,0 +1,4271 @@
+{
+  "project": "快递聚合助手",
+  "version": "1.0",
+  "note": "所有 PNG 已经像素精确校验；iOS 含 Contents.json 可直接拖入 Xcode",
+  "items": [
+    {
+      "key": "plus",
+      "name": "添加",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/plus.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/plus@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/plus@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/plus@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_plus.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/plus.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/plus.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/plus.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/plus.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/plus.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/plus.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "filter",
+      "name": "筛选",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/filter.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/filter@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/filter@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/filter@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_filter.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/filter.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/filter.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/filter.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/filter.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/filter.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/filter.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "refresh",
+      "name": "刷新",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/refresh.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/refresh@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/refresh@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/refresh@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_refresh.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/refresh.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/refresh.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/refresh.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/refresh.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/refresh.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/refresh.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "menu",
+      "name": "菜单",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/menu.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/menu@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/menu@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/menu@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_menu.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/menu.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/menu.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/menu.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/menu.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/menu.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/menu.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "location",
+      "name": "定位地点",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/location.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/location@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/location@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/location@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_location.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/location.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/location.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/location.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/location.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/location.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/location.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "copy",
+      "name": "复制",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/copy.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/copy@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/copy@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/copy@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_copy.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/copy.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/copy.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/copy.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/copy.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/copy.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/copy.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "search",
+      "name": "搜索",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/search.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/search@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/search@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/search@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_search.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/search.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/search.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/search.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/search.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/search.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/search.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "chevron_right",
+      "name": "右箭头",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/chevron_right.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/chevron_right@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/chevron_right@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/chevron_right@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_chevron_right.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/chevron_right.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/chevron_right.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/chevron_right.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/chevron_right.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/chevron_right.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/chevron_right.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "chevron_down",
+      "name": "下箭头",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/chevron_down.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/chevron_down@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/chevron_down@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/chevron_down@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_chevron_down.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/chevron_down.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/chevron_down.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/chevron_down.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/chevron_down.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/chevron_down.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/chevron_down.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "shield",
+      "name": "盾牌安全",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/shield.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/shield@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/shield@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/shield@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_shield.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/shield.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/shield.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/shield.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/shield.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/shield.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/shield.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bell",
+      "name": "通知铃铛",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/bell.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/bell@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/bell@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/bell@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_bell.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/bell.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/bell.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/bell.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/bell.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/bell.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/bell.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "person",
+      "name": "个人",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/person.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/person@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/person@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/person@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_person.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/person.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/person.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/person.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/person.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/person.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/person.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "people",
+      "name": "多人/手机号",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/people.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/people@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/people@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/people@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_people.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/people.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/people.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/people.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/people.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/people.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/people.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "clock",
+      "name": "时间",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/clock.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/clock@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/clock@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/clock@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_clock.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/clock.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/clock.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/clock.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/clock.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/clock.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/clock.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "check_circle",
+      "name": "成功勾选",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/check_circle.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/check_circle@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/check_circle@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/check_circle@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_check_circle.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/check_circle.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/check_circle.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/check_circle.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/check_circle.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/check_circle.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/check_circle.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "alert",
+      "name": "警告提示",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/alert.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/alert@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/alert@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/alert@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_alert.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/alert.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/alert.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/alert.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/alert.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/alert.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/alert.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "close",
+      "name": "关闭",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/close.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/close@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/close@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/close@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_close.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/close.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/close.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/close.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/close.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/close.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/close.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "truck",
+      "name": "物流运输",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/truck.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/truck@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/truck@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/truck@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_truck.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/truck.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/truck.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/truck.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/truck.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/truck.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/truck.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "box",
+      "name": "包裹盒子",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/box.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/box@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/box@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/box@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_box.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/box.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/box.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/box.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/box.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/box.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/box.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "home",
+      "name": "首页",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/home.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/home@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/home@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/home@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_home.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/home.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/home.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/home.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/home.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/home.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/home.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "layers",
+      "name": "分层/分组",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/layers.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/layers@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/layers@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/layers@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_layers.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/layers.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/layers.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/layers.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/layers.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/layers.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/layers.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "link",
+      "name": "链接绑定",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/link.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/link@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/link@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/link@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_link.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/link.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/link.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/link.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/link.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/link.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/link.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "phone",
+      "name": "手机",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/phone.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/phone@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/phone@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/phone@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_phone.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/phone.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/phone.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/phone.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/phone.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/phone.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/phone.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "trash",
+      "name": "删除",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/trash.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/trash@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/trash@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/trash@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_trash.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/trash.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/trash.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/trash.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/trash.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/trash.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/trash.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "lock",
+      "name": "锁/加密",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/lock.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/lock@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/lock@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/lock@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_lock.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/lock.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/lock.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/lock.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/lock.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/lock.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/lock.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "share",
+      "name": "分享",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/share.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/share@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/share@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/share@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_share.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/share.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/share.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/share.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/share.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/share.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/share.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "sliders",
+      "name": "分组设置",
+      "category": "功能线性图标",
+      "svg": "design/src/svg/sliders.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/sliders@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/sliders@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/sliders@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Icons/ic_sliders.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/sliders.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/sliders.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/sliders.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/sliders.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/sliders.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/sliders.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_express_normal",
+      "name": "底部导航图标-tab_express-normal",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_express_normal.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_express_normal@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_express_normal@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_express_normal@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_express_normal.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_express_normal.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_express_normal.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_express_normal.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_express_normal.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_express_normal.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_express_normal.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_express_active",
+      "name": "底部导航图标-tab_express-active",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_express_active.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_express_active@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_express_active@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_express_active@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_express_active.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_express_active.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_express_active.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_express_active.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_express_active.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_express_active.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_express_active.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_channel_normal",
+      "name": "底部导航图标-tab_channel-normal",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_channel_normal.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_channel_normal@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_channel_normal@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_channel_normal@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_channel_normal.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_channel_normal.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_channel_normal.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_channel_normal.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_channel_normal.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_channel_normal.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_channel_normal.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_channel_active",
+      "name": "底部导航图标-tab_channel-active",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_channel_active.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_channel_active@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_channel_active@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_channel_active@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_channel_active.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_channel_active.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_channel_active.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_channel_active.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_channel_active.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_channel_active.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_channel_active.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_mine_normal",
+      "name": "底部导航图标-tab_mine-normal",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_mine_normal.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_mine_normal@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_mine_normal@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_mine_normal@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_mine_normal.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_mine_normal.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_mine_normal.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_mine_normal.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_mine_normal.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_mine_normal.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_mine_normal.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_mine_active",
+      "name": "底部导航图标-tab_mine-active",
+      "category": "Tab图标",
+      "svg": "design/src/svg/tab_mine_active.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/tab_mine_active@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/tab_mine_active@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/tab_mine_active@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/TabBar/tab_mine_active.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/tab_mine_active.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/tab_mine_active.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/tab_mine_active.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/tab_mine_active.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/tab_mine_active.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/tab_mine_active.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_taobao",
+      "name": "淘宝徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_taobao.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_taobao@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_taobao@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_taobao@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_taobao.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_taobao.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_taobao.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_taobao.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_taobao.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_taobao.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_taobao.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_pdd",
+      "name": "拼多多徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_pdd.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_pdd@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_pdd@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_pdd@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_pdd.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_pdd.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_pdd.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_pdd.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_pdd.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_pdd.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_pdd.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_douyin",
+      "name": "抖音徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_douyin.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_douyin@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_douyin@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_douyin@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_douyin.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_douyin.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_douyin.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_douyin.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_douyin.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_douyin.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_douyin.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_jd",
+      "name": "京东徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_jd.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_jd@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_jd@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_jd@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_jd.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_jd.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_jd.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_jd.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_jd.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_jd.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_jd.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_1688",
+      "name": "1688徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_1688.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_1688@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_1688@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_1688@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_1688.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_1688.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_1688.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_1688.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_1688.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_1688.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_1688.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_manual",
+      "name": "手动单号徽标",
+      "category": "渠道徽标",
+      "svg": "design/src/svg/channel_manual.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_manual@1x.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_manual@2x.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_manual@3x.png",
+            "px": [
+              72,
+              72
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_manual.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_manual.png",
+            "px": [
+              24,
+              24
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_manual.png",
+            "px": [
+              36,
+              36
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_manual.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_manual.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_manual.png",
+            "px": [
+              96,
+              96
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_manual.png",
+            "px": [
+              72,
+              72
+            ],
+            "vp_hint": "24vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_taobao_large",
+      "name": "淘宝徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_taobao.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_taobao_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_taobao_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_taobao_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_taobao_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_taobao_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_taobao_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_taobao_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_taobao_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_taobao_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_taobao_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_pdd_large",
+      "name": "拼多多徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_pdd.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_pdd_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_pdd_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_pdd_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_pdd_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_pdd_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_pdd_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_pdd_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_pdd_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_pdd_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_pdd_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_douyin_large",
+      "name": "抖音徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_douyin.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_douyin_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_douyin_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_douyin_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_douyin_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_douyin_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_douyin_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_douyin_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_douyin_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_douyin_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_douyin_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_jd_large",
+      "name": "京东徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_jd.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_jd_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_jd_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_jd_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_jd_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_jd_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_jd_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_jd_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_jd_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_jd_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_jd_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_1688_large",
+      "name": "1688徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_1688.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_1688_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_1688_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_1688_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_1688_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_1688_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_1688_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_1688_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_1688_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_1688_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_1688_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "channel_manual_large",
+      "name": "手动单号徽标（72pt大标）",
+      "category": "渠道大徽标",
+      "svg": "design/src/svg/channel_manual.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/channel_manual_large@1x.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/channel_manual_large@2x.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/channel_manual_large@3x.png",
+            "px": [
+              216,
+              216
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Channels/channel_manual_large.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-mdpi",
+            "path": "design/slices/android/res/drawable-mdpi/channel_manual_large.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/drawable-hdpi",
+            "path": "design/slices/android/res/drawable-hdpi/channel_manual_large.png",
+            "px": [
+              108,
+              108
+            ]
+          },
+          {
+            "dir": "res/drawable-xhdpi",
+            "path": "design/slices/android/res/drawable-xhdpi/channel_manual_large.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/drawable-xxhdpi",
+            "path": "design/slices/android/res/drawable-xxhdpi/channel_manual_large.png",
+            "px": [
+              216,
+              216
+            ]
+          },
+          {
+            "dir": "res/drawable-xxxhdpi",
+            "path": "design/slices/android/res/drawable-xxxhdpi/channel_manual_large.png",
+            "px": [
+              288,
+              288
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/channel_manual_large.png",
+            "px": [
+              216,
+              216
+            ],
+            "vp_hint": "72vp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "illus_empty_packages",
+      "name": "空包裹插画",
+      "category": "插画",
+      "svg": "design/src/svg/illus_empty_packages.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/illus_empty_packages@1x.png",
+            "px": [
+              360,
+              220
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/illus_empty_packages@2x.png",
+            "px": [
+              720,
+              440
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/illus_empty_packages@3x.png",
+            "px": [
+              1080,
+              660
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Illustrations/illus_empty_packages.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-nodpi",
+            "path": "design/slices/android/res/drawable-nodpi/illus_empty_packages.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/illus_empty_packages.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "illus_bind_channel",
+      "name": "待绑定渠道插画",
+      "category": "插画",
+      "svg": "design/src/svg/illus_bind_channel.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/illus_bind_channel@1x.png",
+            "px": [
+              360,
+              220
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/illus_bind_channel@2x.png",
+            "px": [
+              720,
+              440
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/illus_bind_channel@3x.png",
+            "px": [
+              1080,
+              660
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Illustrations/illus_bind_channel.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-nodpi",
+            "path": "design/slices/android/res/drawable-nodpi/illus_bind_channel.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/illus_bind_channel.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "illus_load_failed",
+      "name": "加载失败插画",
+      "category": "插画",
+      "svg": "design/src/svg/illus_load_failed.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/illus_load_failed@1x.png",
+            "px": [
+              360,
+              220
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/illus_load_failed@2x.png",
+            "px": [
+              720,
+              440
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/illus_load_failed@3x.png",
+            "px": [
+              1080,
+              660
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Illustrations/illus_load_failed.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-nodpi",
+            "path": "design/slices/android/res/drawable-nodpi/illus_load_failed.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/illus_load_failed.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "illus_login_shield",
+      "name": "Cookie安全盾牌插画",
+      "category": "插画",
+      "svg": "design/src/svg/illus_login_shield.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/illus_login_shield@1x.png",
+            "px": [
+              360,
+              220
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/illus_login_shield@2x.png",
+            "px": [
+              720,
+              440
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/illus_login_shield@3x.png",
+            "px": [
+              1080,
+              660
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Illustrations/illus_login_shield.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-nodpi",
+            "path": "design/slices/android/res/drawable-nodpi/illus_login_shield.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/illus_login_shield.png",
+            "px": [
+              720,
+              440
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "bg_finance_header",
+      "name": "金融深蓝头部背景",
+      "category": "背景",
+      "svg": "design/src/svg/bg_finance_header.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "1x",
+            "path": "design/slices/common/1x/bg_finance_header@1x.png",
+            "px": [
+              375,
+              236
+            ]
+          },
+          {
+            "scale": "2x",
+            "path": "design/slices/common/2x/bg_finance_header@2x.png",
+            "px": [
+              750,
+              472
+            ]
+          },
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/bg_finance_header@3x.png",
+            "px": [
+              1125,
+              708
+            ]
+          }
+        ],
+        "ios": "design/slices/ios/Assets.xcassets/Illustrations/bg_finance_header.imageset",
+        "android": [
+          {
+            "dir": "res/drawable-nodpi",
+            "path": "design/slices/android/res/drawable-nodpi/bg_finance_header.png",
+            "px": [
+              750,
+              472
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/bg_finance_header.png",
+            "px": [
+              750,
+              472
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "app_icon",
+      "name": "App 应用图标母图",
+      "category": "App图标",
+      "svg": "design/src/svg/app_icon.svg",
+      "targets": {
+        "common": [
+          {
+            "scale": "3x",
+            "path": "design/slices/common/3x/app_icon@3x.png",
+            "px": [
+              1024,
+              1024
+            ]
+          }
+        ],
+        "android": [
+          {
+            "dir": "res/mipmap-mdpi",
+            "path": "design/slices/android/res/mipmap-mdpi/ic_launcher.png",
+            "px": [
+              48,
+              48
+            ]
+          },
+          {
+            "dir": "res/mipmap-hdpi",
+            "path": "design/slices/android/res/mipmap-hdpi/ic_launcher.png",
+            "px": [
+              72,
+              72
+            ]
+          },
+          {
+            "dir": "res/mipmap-xhdpi",
+            "path": "design/slices/android/res/mipmap-xhdpi/ic_launcher.png",
+            "px": [
+              96,
+              96
+            ]
+          },
+          {
+            "dir": "res/mipmap-xxhdpi",
+            "path": "design/slices/android/res/mipmap-xxhdpi/ic_launcher.png",
+            "px": [
+              144,
+              144
+            ]
+          },
+          {
+            "dir": "res/mipmap-xxxhdpi",
+            "path": "design/slices/android/res/mipmap-xxxhdpi/ic_launcher.png",
+            "px": [
+              192,
+              192
+            ]
+          }
+        ],
+        "harmony": [
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/app_icon.png",
+            "px": [
+              1024,
+              1024
+            ],
+            "note": "AppIcon 主图"
+          },
+          {
+            "path": "design/slices/harmony/entry/src/main/resources/base/media/startIcon.png",
+            "px": [
+              144,
+              144
+            ],
+            "note": "startIcon（module.json5 引用）"
+          }
+        ]
+      }
+    }
+  ],
+  "ios_appiconset": "design/slices/ios/Assets.xcassets/AppIcon.appiconset"
+}

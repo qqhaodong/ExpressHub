@@ -1,0 +1,14 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" style="font-family:PingFang SC,sans-serif">
+    <circle cx="180" cy="115" r="82" fill="#E6F4FF"/>
+    <circle cx="180" cy="115" r="104" fill="none" stroke="#D6E8FF" stroke-width="1.5" stroke-dasharray="5 6"/>
+    <polygon points="112,100 180,76 248,100 180,126" fill="#FFE4B5"/>
+    <polygon points="112,100 180,126 180,176 112,148" fill="#F4C97A"/>
+    <polygon points="248,100 180,126 180,176 248,148" fill="#E8B45A"/>
+    <polygon points="160,82 196,82 180,126 144,126" fill="#1677FF" opacity=".9"/>
+    <rect x="118" y="64" width="54" height="36" rx="6" fill="#ffffff" transform="rotate(-12 145 82)" opacity=".95"/>
+    <circle cx="242" cy="68" r="28" fill="#ffffff" stroke="#1677FF" stroke-width="6"/>
+    <line x1="263" y1="88" x2="282" y2="106" stroke="#1677FF" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="242" cy="68" r="18" fill="#E6F4FF"/>
+    <path d="M236 68h12M242 62v12" stroke="#1677FF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="96" cy="66" r="5" fill="#F4C97A"/><circle cx="270" cy="150" r="6" fill="#1677FF" opacity=".4"/>
+</svg>

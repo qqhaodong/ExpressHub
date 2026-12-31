@@ -1,0 +1,35 @@
+sequenceDiagram
+    autonumber
+    actor U as 用户
+    participant UI as 首页UI（下拉手势）
+    participant SE as SyncEngine（手机端）
+    participant AD as 5渠道 Adapter（手机端）
+    participant LDB as 本地 SQLite
+    participant API as Docker API（192.0.2.10:8080）
+    participant DB as MySQL（express_hub）
+
+    U->>UI: 按住列表下拉超过阈值松手（或点菜单刷新）
+    UI->>UI: 展开下拉 Loading 面板（0/8 计数+进度条）
+    UI->>SE: refreshAll(trigger="pull")
+    SE->>LDB: 读取所有正常已绑账号（共8个）
+    SE->>AD: 按渠道并发启动；同渠道多账号间隔0.5s错峰
+    Note over AD: 每账号携带自己的Cookie独立请求，15秒超时
+    AD-->>SE: 返回各账号包裹列表（部分成功，2个失败）
+    SE->>SE: 内核基线比对（首同步丢弃历史签收/活跃转已取件）
+    SE->>LDB: 事务写入新快照与归档记录，脏数据标 dirty=1
+    SE->>API: POST /api/v1/sync/push（批量包裹变更+已取件记录）
+    API->>DB: 事务执行幂等 UPSERT（owner_id+client_pkg_id）
+    DB-->>API: 写入成功
+    API-->>SE: 返回成功ID列表与新server_time游标
+    SE->>LDB: 清除已成功记录的 dirty 标记
+    SE->>API: POST /api/v1/sync-logs/batch（上报8条各账号同步结果日志）
+    API->>DB: 写入 sync_logs（含2条fail原因明细）
+    SE-->>UI: 返回 SyncReport（6成功，2失败明细）
+    UI->>UI: Loading 原地变为黄色结果卡，点名2个失败账号
+    U->>UI: 点「查看失败账号并重试」-> 淘宝·小号点「单独重试」
+    UI->>SE: refreshAccount(淘宝小号ID)
+    SE->>AD: 单独拉取该账号
+    AD-->>SE: 成功返回
+    SE->>LDB: 更新本地并标 dirty
+    SE->>API: POST /sync/push 补传
+    UI->>UI: 该卡片变绿，顶部失败数 2 -> 1

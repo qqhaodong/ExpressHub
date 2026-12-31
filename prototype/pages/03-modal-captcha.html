@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>弹窗：滑块/人机验证提示 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+    
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+    <div class="underlay-wrap">
+      <div class="page-underlay">
+    
+    
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="channels"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button></div>
+      <div class="nav-center"><div class="nav-title">淘宝 官方登录</div><div class="nav-subtitle">独立登录环境 · 不影响其他账号</div></div>
+      <div class="nav-right"><button class="nav-link-btn" data-toast="已重新加载官方登录网页">刷新</button></div>
+    </div>
+    
+    <div class="web-bar">
+      <span style="color:#248A3D;display:flex"><svg  class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+      <div class="web-url-pill"><span id="web-url-text">https://login.m.taobao.com/login.htm</span></div>
+      <button class="nav-link-btn" style="font-size:11px" data-toast="正在通过官方接口检查登录状态…">检测</button>
+    </div>
+    <div class="scroll-area">
+      <div class="banner banner-blue" style="margin:8px 12px 0;padding:8px 10px;font-size:11.5px">
+        <span>🔒 当前为<strong>独立隔离网页环境</strong>：在这里登录新账号，不会把已绑定的「主号」等账号顶下线。</span>
+      </div>
+      <div class="web-content" style="padding:18px 16px">
+        <div class="web-logo-circle" id="web-logo" style="background:#FF5000;width:50px;height:50px;font-size:20px;margin-bottom:10px">淘</div>
+        <div style="text-align:center;font-size:18px;font-weight:700;margin-bottom:3px" id="web-login-h">淘宝账号登录</div>
+        <div style="text-align:center;font-size:11.5px;color:#8E8E93;margin-bottom:14px">官方网页登录 · 密码直接交给网站，App 不记录</div>
+
+        <div class="mock-input"><span>手机号 / 会员名</span><span style="color:#1C1C1E;font-weight:600" id="mock-acc">138****8821</span></div>
+        <div class="mock-input"><span>登录密码</span><span>••••••••••</span></div>
+        <div class="mock-input"><span>短信验证码</span><span data-toast="模拟向手机发送验证码（真实环境在网页内输入）" style="cursor:pointer">获取验证码</span></div>
+
+        <button class="mock-login-btn" id="web-login-btn" style="background:#FF5000;height:42px" data-action="mockLoginCapture">登录</button>
+      </div>
+
+      <div class="proto-float-panel" style="margin-top:8px">
+        <div class="proto-float-title">⚙ 原型演示操作台（真实 App 无此面板，登录后自动抓 Cookie）</div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <button class="btn-block-primary" style="height:38px;font-size:13px" data-action="mockLoginCapture">✓ 模拟已登录完成 → 自动抓取 Cookie</button>
+          <div class="row-btns">
+            <button class="btn-block-secondary" style="height:33px;font-size:11.5px" data-nav="modal-captcha">滑块验证</button>
+            <button class="btn-block-secondary" style="height:33px;font-size:11.5px" data-nav="modal-cookie-expired">登录异常</button>
+            <button class="btn-block-secondary" style="height:33px;font-size:11.5px" data-nav="modal-duplicate-account">重复账号</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff;padding:3px 0 2px">
+      <div class="safe-tip"><svg  class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> 新账号 Cookie 单独加密存入钥匙串，不与旧账号混用</div>
+      <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+    </div>
+    </div>
+      <div class="modal-mask center-mask" data-mask-close="webview-login">
+        <div class="dialog">
+        <div style="width:48px;height:48px;border-radius:14px;background:#FFF4E5;color:#D96400;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-size:22px">🧩</div>
+        <div class="dialog-title">请先完成网页里的滑块验证</div>
+        <div class="dialog-desc" style="text-align:left;margin-top:8px;line-height:1.6">
+          平台检测到新账号登录环境，弹出了滑块/拼图验证。请直接在上方官方网页里<b>用手指拖动滑块</b>完成即可。<br><br>
+          · 同渠道多账号时，App 也会错开刷新时间，尽量减少弹滑块。<br>
+          · 通过后自动抓取当前账号 Cookie，不影响其他已绑账号。
+        </div>
+        <div class="dialog-btns">
+          <button class="btn-block-secondary" data-nav="webview-login">返回网页去滑</button>
+          <button class="btn-block-primary" data-nav="modal-cookie-success">模拟已滑完→抓取成功</button>
+        </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+      </div>
+    </div>
+    
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

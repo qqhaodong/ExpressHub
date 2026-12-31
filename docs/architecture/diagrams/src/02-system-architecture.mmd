@@ -1,0 +1,30 @@
+flowchart TB
+    subgraph L1["① 三端原生表现层（UI Layer）"]
+        direction LR
+        IOS["iOS 27 · SwiftUI<br/>（iPhone 原生界面/手势）"]
+        AND["Android 16 · Jetpack Compose<br/>（Kotlin 原生界面）"]
+        HOS["鸿蒙 7 · ArkUI（ArkTS）<br/>（HarmonyOS NEXT 原生）"]
+    end
+
+    subgraph L2["② 手机本地业务处理层（On-Device Processing，核心放手机）"]
+        direction TB
+        CORE["共享解析内核 express-core（Rust 编译三端静态/动态库）<br/>5渠道Adapter · Cookie请求构造 · 状态分类器 · 基线已取件判定 · 分组聚合"]
+        PLAT["平台能力接口层（由各端原生实现注入内核）<br/>WKWebView / Android WebView / ArkWeb 登录抓 Cookie<br/>Keychain / Keystore / Asset 本地凭证保险箱"]
+    end
+
+    subgraph L3["③ 本地持久化与同步队列"]
+        LDB[("手机本地 SQLite<br/>首屏秒开缓存 · dirty脏标记队列 · 离线可用")]
+        QUEUE["增量同步器 SyncQueue<br/>批量上行 + 游标增量下行 · 失败本地暂存补传"]
+    end
+
+    subgraph L4["④ 远端 Docker 服务与数据库（192.0.2.10，无域名）"]
+        API["独立 Docker 容器：express-api<br/>FastAPI + Uvicorn · X-Api-Key 鉴权 · 参数校验 · 幂等写入"]
+        DB[("MySQL 8.0 数据库 express_hub<br/>地址：192.0.2.10:3306（仅 Docker 内网/本机访问）<br/>存包裹记录、已取件记录、尾号备注、同步日志")]
+    end
+
+    L1 --> L2
+    CORE <--> PLAT
+    CORE <--> LDB
+    CORE --> QUEUE
+    QUEUE <-->|"HTTP :8080 / 自签HTTPS :8443<br/>IP直连 + ApiKey 鉴权（不传Cookie明文）"| API
+    API -->|"内网 TCP 3306<br/>SQLAlchemy / PyMySQL"| DB

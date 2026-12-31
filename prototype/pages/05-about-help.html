@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>关于与常见问题帮助 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="settings"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>返回</span></button></div>
+      <div class="nav-center"><div class="nav-title">关于与帮助</div></div>
+      <div class="nav-right"></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div style="text-align:center;padding:20px 0 16px">
+            <div style="width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,#0A84FF,#5E5CE6);color:#fff;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px">递</div>
+            <div style="font-size:17px;font-weight:700">快递聚合助手</div>
+            <div style="font-size:12px;color:#8E8E93;margin-top:3px">版本 v0.1（决策原型版） · 适用 iOS 16 及以上</div>
+          </div>
+          <div class="section-label">常见问题（点问题展开白话解答）</div>
+          
+            <div class="faq-item open">
+              <div class="faq-q" data-faq><span>Cookie 到底是什么？安全吗？</span><span style="color:#8E8E93;font-size:12px">－</span></div>
+              <div class="faq-a">你可以把它理解成网站发给你浏览器的一张“临时通行证”。你在 App 内置的官方网页里登录成功后，网站把 Cookie 发给网页，App 把它存进 iPhone 系统自带的加密保险箱（Keychain）里。之后查物流就带着它，不用每次输密码。它只存在你这台手机里，App 没有后台服务器，不会上传。</div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-q" data-faq><span>为什么过几天就提示「登录失效」要重登？</span><span style="color:#8E8E93;font-size:12px">＋</span></div>
+              <div class="faq-a">购物平台为了账号安全，不会让一张通行证永久有效（通常几天到几周），或者检测到登录环境变化时主动让它作废。这是平台的安全机制，不是 App 坏了。失效时点「重新登录」走一遍网页登录就好，之前同步的包裹都还在。</div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-q" data-faq><span>为什么有的包裹没有取件码？</span><span style="color:#8E8E93;font-size:12px">＋</span></div>
+              <div class="faq-a">拼多多、抖音等平台默认开启「号码保护（隐私号）」，快递员和驿站拿到的不是你的真实手机号，部分接口回传时就不带明文取件码。遇到这种包裹，App 会提供「去官方 App 查看」一键跳转，或者你看完后在详情里「手动填写取件码」，填一次本机就记住了。</div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-q" data-faq><span>锁屏后 App 能一直在后台自动刷新吗？</span><span style="color:#8E8E93;font-size:12px">＋</span></div>
+              <div class="faq-a">不能完全保证，这是苹果 iOS 系统的统一限制（为了保护续航）。iOS 只允许 App 在后台被系统「择机唤醒」跑一小会儿，具体什么时候醒由系统决定。所以本 App 的策略是：只要打开 App 立刻自动刷，平时也可手动一键刷；后台刷新作为补充。</div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-q" data-faq><span>为什么「已取件」里没有我上个月取的快递？</span><span style="color:#8E8E93;font-size:12px">＋</span></div>
+              <div class="faq-a">这是按你定的规则专门设计的：从 App 安装并完成渠道绑定之后开始记录。第一次绑定时平台上已经签收的历史订单直接忽略；之后正在路上或已在驿站（但还没取）的包裹被取走时，才会自动记入「已取件」。你也可以手动点「我已取件」。</div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-q" data-faq><span>开发方会看到我买了什么东西吗？</span><span style="color:#8E8E93;font-size:12px">＋</span></div>
+              <div class="faq-a">不会。这个 App 没有任何自己的服务器，所有包裹列表、手机号、Cookie 都只保存在你自己的 iPhone 本地。所有网络请求都是从你的手机直接发给淘宝、京东等官方服务器的。</div>
+            </div>
+            
+          <div style="padding:6px 14px 0">
+            <button class="btn-block-primary" data-nav="channels">去检查我的渠道登录状态</button>
+          </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+        document.addEventListener('click', function(e) {
+          const q = e.target.closest('[data-faq]');
+          if (q) {
+            const span = q.querySelector('span:last-child');
+            if (span) span.textContent = q.closest('.faq-item').classList.contains('open') ? '－' : '＋';
+          }
+        });
+        
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

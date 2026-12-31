@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>消息通知设置 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="settings"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>返回</span></button></div>
+      <div class="nav-center"><div class="nav-title">消息通知设置</div></div>
+      <div class="nav-right"></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div class="section-label">快递提醒（本地通知）</div>
+          <div class="inset-group">
+            
+    <div class="cell">
+      <div class="cell-icon" style="background:#FF9500"><svg  class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+      <div class="cell-body"><div class="cell-title">新到待取件提醒</div><div class="cell-sub">发现包裹进入驿站或快递柜时通知你</div></div>
+      <div class="switch on" data-switch data-switch-toast="新到待取件提醒"></div>
+    </div>
+    
+            
+    <div class="cell">
+      <div class="cell-icon" style="background:#007AFF"><svg  class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+      <div class="cell-body"><div class="cell-title">取件码更新提醒</div><div class="cell-sub">补全或变更取件码时推送提醒</div></div>
+      <div class="switch" data-switch data-switch-toast="取件码更新提醒"></div>
+    </div>
+    
+            
+    <div class="cell">
+      <div class="cell-icon" style="background:#E0342B"><svg  class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div class="cell-body"><div class="cell-title">快递柜超时费提醒</div><div class="cell-sub">如丰巢超过 18 小时可能产生保管费时提醒</div></div>
+      <div class="switch on" data-switch data-switch-toast="快递柜超时费提醒"></div>
+    </div>
+    
+          </div>
+          <div class="section-label">账号状态提醒</div>
+          <div class="inset-group">
+            
+    <div class="cell">
+      <div class="cell-icon" style="background:#34C759"><svg  class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div class="cell-body"><div class="cell-title">渠道 Cookie 失效提醒</div><div class="cell-sub">某平台登录失效需重新登录时通知你</div></div>
+      <div class="switch on" data-switch data-switch-toast="Cookie 失效提醒"></div>
+    </div>
+    
+          </div>
+          <div class="banner banner-blue">
+            <span>以上均为<strong>本地通知</strong>，不需要 App 后端服务器。首次开启时需在 iPhone「设置 → 通知」中允许本 App 发送通知。</span>
+          </div>
+          <div style="padding:0 14px">
+            <button class="btn-block-secondary" data-toast="正式版将跳转 iPhone 系统设置 → 通知 → 快递聚合助手">前往 iOS 系统通知权限检查 ›</button>
+          </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

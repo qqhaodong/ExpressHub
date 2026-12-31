@@ -1,0 +1,40 @@
+sequenceDiagram
+    autonumber
+    actor U as 用户
+    participant UI as 三端原生UI<br/>(SwiftUI/Compose/ArkUI)
+    participant AS as AuthService<br/>(手机本地)
+    participant WV as 独立隔离WebView容器<br/>(独立DataStore)
+    participant SITE as 官方登录网页与接口<br/>(淘宝/抖音等)
+    participant KV as 本地安全存储<br/>(Keychain/Keystore/Asset)
+    participant API as 远端Docker API<br/>192.0.2.10:8080
+
+    U->>UI: 渠道分组点「+ 添加xx账号」
+    UI->>AS: 检查当前渠道已绑账号数
+    AS->>AS: 本地计数校验（不足3个）
+    alt 已达3个上限
+        AS-->>UI: 返回上限提示
+        UI-->>U: 弹出「已达3个上限」弹窗
+    else 未满3个（少于3个）
+        AS->>WV: 创建独立DataStore会话（非default）
+        WV->>SITE: 加载官方登录页
+        U->>WV: 输账号密码/短信码（手动滑块）
+        WV->>SITE: 提交登录
+        SITE-->>WV: 下发登录态 Set-Cookie
+        loop 每1秒轮询，最长60秒
+            AS->>WV: 读取该独立容器Cookie
+        end
+        AS->>SITE: 用Cookie请求用户信息/订单试探接口
+        SITE-->>AS: 返回 platform_uid 与昵称
+        AS->>AS: 查询本地与远端是否已存在同platform_uid
+        alt 已存在（重复账号）
+            UI-->>U: 弹「该账号已绑定，是否更新Cookie」
+            U->>UI: 选「更新原账号Cookie」
+        else 新账号
+            U->>UI: 输入账号备注名（如 小号B）
+        end
+        AS->>KV: 按 cookie_{channel}_{accountId} 独立写入
+        Note over AS,KV: Cookie仅存本机钥匙串，不传数据库
+        AS->>API: POST /accounts/sync（仅账号元数据：备注/昵称/平台ID/状态）
+        API-->>AS: 入库成功（事务校验每渠道≤3）
+        AS-->>UI: 关闭WebView，自动触发首次同步建基线
+    end

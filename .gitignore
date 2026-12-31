@@ -1,0 +1,69 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+.swiftpm/
+Package.resolved
+
+# Python (原型构建与校验脚本)
+__pycache__/
+*.pyc
+.venv/
+
+# Node / 测试临时产物
+node_modules/
+test-results/
+screenshots/
+
+# 签名密钥与后端环境变量（严禁入库）
+*.keystore
+*.jks
+*.p12
+backend/.env
+
+# 本地调试、证书与构建输出
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cer
+*.p7b
+*.pfx
+*.mobileprovision
+*.keystore.*
+*.xcarchive/
+*.ipa
+*.apk
+*.hap
+*.log
+*.local.json5
+local.properties
+.gradle/
+.kotlin/
+.hvigor/
+.ohpm/
+oh_modules/
+.idea/
+.signing/
+.pytest_cache/
+.ruff_cache/
+.coverage
+backend/ssl/
+backend/backups/
+harmony/credentials/
+harmony/signing/
+backend/pki/
+LocalService.plist
+express_*.der
+express_*.crt
+*.p8
+*.csr
+*.hbc
+*.har

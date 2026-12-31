@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01-home-pending",
+    "title": "首页 · 待取件（默认）",
+    "category": "快递首页",
+    "file": "design/exports/01-home-pending.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "02-home-group-phone",
+    "title": "首页 · 手机号 › 地点 分组",
+    "category": "快递首页",
+    "file": "design/exports/02-home-group-phone.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "03-ptr-loading",
+    "title": "下拉刷新 · Loading 动效",
+    "category": "刷新体验",
+    "file": "design/exports/03-ptr-loading.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "04-refresh-fail",
+    "title": "刷新结果 · 失败账号提示",
+    "category": "刷新体验",
+    "file": "design/exports/04-refresh-fail.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "05-action-menu",
+    "title": "统一快捷菜单（三合一）",
+    "category": "首页导航",
+    "file": "design/exports/05-action-menu.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "06-add-tracking",
+    "title": "手动添加单号弹窗",
+    "category": "手动单号",
+    "file": "design/exports/06-add-tracking.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "07-detail-pending",
+    "title": "包裹详情 · 取件码大卡",
+    "category": "包裹详情",
+    "file": "design/exports/07-detail-pending.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "08-home-transit",
+    "title": "首页 · 在途快递",
+    "category": "快递首页",
+    "file": "design/exports/08-home-transit.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "09-channels",
+    "title": "渠道与多账号管理",
+    "category": "多账号",
+    "file": "design/exports/09-channels.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "10-webview-login",
+    "title": "内置网页登录抓 Cookie",
+    "category": "渠道账号",
+    "file": "design/exports/10-webview-login.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "11-phone-notes",
+    "title": "尾号与备注（自动识别）",
+    "category": "设置与尾号",
+    "file": "design/exports/11-phone-notes.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "12-home-picked",
+    "title": "已取件（仅绑定后）",
+    "category": "快递首页",
+    "file": "design/exports/12-home-picked.png",
+    "width_px": 780,
+    "height_px": 1688
+  },
+  {
+    "id": "13-settings",
+    "title": "我的 · 设置首页",
+    "category": "设置",
+    "file": "design/exports/13-settings.png",
+    "width_px": 780,
+    "height_px": 1688
+  }
+]

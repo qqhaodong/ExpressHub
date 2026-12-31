@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>弹窗：单账号解绑确认 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+    
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+    <div class="underlay-wrap">
+      <div class="page-underlay">
+    
+    <div class="scroll-area">
+      <div class="home-top" style="padding-bottom:8px">
+        <div>
+          <div class="home-title-row"><h1>渠道与账号</h1></div>
+          <div class="last-refresh">5 个渠道 · 每个渠道最多绑 3 个账号</div>
+        </div>
+      </div>
+      
+        <div class="summary-strip">
+          <div><div class="ss-num">8 个账号</div><div class="ss-label">7 个正常 · 1 个失效 ｜ 每渠道最多 3 个</div></div>
+          <button class="cc-btn" style="background:rgba(255,255,255,.18);color:#fff" data-nav="modal-refresh-progress">全部刷新</button>
+        </div>
+        
+      
+    <div class="banner banner-blue" style="margin-bottom:10px">
+      <svg  class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      <span><b>一号一格，互不顶号：</b>同渠道多个账号的 Cookie 分开存在手机钥匙串里。比如「拼多多·小号A」失效了，「主号」和「妈妈号」照常同步！</span>
+    </div>
+    
+      
+        <div class="channel-group" data-ch-group="taobao">
+          <div class="cg-head">
+            <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:13px;background:#FF5000">淘</div>
+            <span class="cg-title">淘宝</span>
+            <span class="cg-count-pill">已绑 2/3</span>
+            <span style="margin-left:auto"><span class="bind-tag bt-bound">2 个正常</span></span>
+          </div>
+          
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">主号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=taobao">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=taobao&remark=主号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 t***88 · 尾号 8821 ｜ 上次同步 21:08</div>
+    </div>
+    
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">小号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=taobao">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=taobao&remark=小号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 tb_小***992 · 尾号 3609 ｜ 上次同步 21:08</div>
+    </div>
+    
+          <div class="cg-add-bar" data-nav="modal-bind-method" data-query="channel=taobao">+ 添加淘宝账号（还可再绑 1 个）</div>
+        </div>
+        
+        <div class="channel-group" data-ch-group="pdd">
+          <div class="cg-head">
+            <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:13px;background:#E02E24">拼</div>
+            <span class="cg-title">拼多多</span>
+            <span class="cg-count-pill full">已绑 3/3</span>
+            <span style="margin-left:auto"><span class="bind-tag bt-expired">1 个失效</span></span>
+          </div>
+          
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">主号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=pdd">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=pdd&remark=主号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 pdd_***1001 · 尾号 8821 ｜ 上次同步 21:08</div>
+    </div>
+    
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">小号A</span>
+        <span class="bind-tag bt-expired">Cookie失效</span>
+        <div class="acct-row-actions">
+          
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="modal-cookie-expired">查看原因</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=pdd&remark=小号A">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 pdd_***8821 · 尾号 3609 ｜ <span style="color:#E0342B">停在 20:15（旧缓存保留）</span></div>
+    </div>
+    
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">妈妈号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=pdd">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=pdd&remark=妈妈号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 pdd_***1093 · 尾号 1274 ｜ 上次同步 21:08</div>
+    </div>
+    
+          <div class="cg-add-bar limit" data-nav="modal-account-limit" data-query="channel=pdd">已达 3 个账号上限（点击查看说明） ›</div>
+        </div>
+        
+        <div class="channel-group" data-ch-group="douyin">
+          <div class="cg-head">
+            <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:13px;background:#161823">抖</div>
+            <span class="cg-title">抖音</span>
+            <span class="cg-count-pill">已绑 1/3</span>
+            <span style="margin-left:auto"><span class="bind-tag bt-bound">1 个正常</span></span>
+          </div>
+          
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">我的号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=douyin">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=douyin&remark=我的号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 抖友_***6621 · 尾号 8821 ｜ 上次同步 21:08</div>
+    </div>
+    
+          <div class="cg-add-bar" data-nav="modal-bind-method" data-query="channel=douyin">+ 添加抖音账号（还可再绑 2 个）</div>
+        </div>
+        
+        <div class="channel-group" data-ch-group="jd">
+          <div class="cg-head">
+            <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:13px;background:#E1251B">京</div>
+            <span class="cg-title">京东</span>
+            <span class="cg-count-pill">已绑 1/3</span>
+            <span style="margin-left:auto"><span class="bind-tag bt-bound">1 个正常</span></span>
+          </div>
+          
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">京东主号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=jd">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=jd&remark=京东主号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 jd_9***21 · 尾号 8821 ｜ 上次同步 21:08</div>
+    </div>
+    
+          <div class="cg-add-bar" data-nav="modal-bind-method" data-query="channel=jd">+ 添加京东账号（还可再绑 2 个）</div>
+        </div>
+        
+        <div class="channel-group" data-ch-group="1688">
+          <div class="cg-head">
+            <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:13px;background:#E64A19">16</div>
+            <span class="cg-title">1688</span>
+            <span class="cg-count-pill">已绑 1/3</span>
+            <span style="margin-left:auto"><span class="bind-tag bt-bound">1 个正常</span></span>
+          </div>
+          
+    <div class="acct-row">
+      <div class="acct-row-top">
+        <span class="acct-name">采购号</span>
+        <span class="bind-tag bt-bound">正常</span>
+        <div class="acct-row-actions">
+          <button class="acct-mini-btn" style="background:#EAF3FF;color:#007AFF" data-nav="modal-refresh-progress">同步</button>
+          <button class="acct-mini-btn" style="color:#007AFF;background:#F7FBFF" data-nav="webview-login" data-query="channel=1688">重登</button>
+          <button class="acct-mini-btn" style="color:#8E8E93" data-nav="modal-unbind" data-query="ch=1688&remark=采购号">解绑</button>
+        </div>
+      </div>
+      <div class="acct-meta-line">账号 1688_***307 · 尾号 1274 ｜ 上次同步 21:08</div>
+    </div>
+    
+          <div class="cg-add-bar" data-nav="modal-bind-method" data-query="channel=1688">+ 添加1688账号（还可再绑 2 个）</div>
+        </div>
+        
+      <div class="text-note" style="margin:0 16px 6px">小提示：「渠道账号」是你登录购物平台的账号；「收件手机号尾号」是包裹上的手机号。一个购物账号下也可以有多个收件手机号。</div>
+    </div>
+    <div class="tab-bar"><button class="tab-item" data-nav="home-pending-loc"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span>快递</span></button><button class="tab-item active" data-nav="channels"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><span>渠道</span></button><button class="tab-item" data-nav="settings"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>我的</span></button><div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div></div>
+    </div>
+      <div class="modal-mask center-mask" data-mask-close="channels">
+        <div class="dialog">
+        <div style="width:48px;height:48px;border-radius:50%;background:#FDECEB;color:#E0342B;display:flex;align-items:center;justify-content:center;margin:0 auto 10px">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+        </div>
+        <div class="dialog-title">解绑「<span id="ub-ch">拼多多</span> · <span id="ub-rem">小号A</span>」？</div>
+        <div style="text-align:left;background:#F8F8FA;border-radius:11px;padding:11px 12px;margin-top:10px;font-size:12.5px;line-height:1.65;color:#3A3A3C">
+          <div>1️⃣ 只删除这 1 个账号的 Cookie，腾出 1 个绑定名额</div>
+          <div>2️⃣ 只停止这个账号名下包裹的后续同步</div>
+          <div style="color:#248A3D;font-weight:600">✅ 同渠道其他账号（如主号、妈妈号）完全不受影响</div>
+          <div style="color:#248A3D;font-weight:600">✅ 已记入「已取件」的历史记录保留</div>
+        </div>
+        <div class="dialog-btns">
+          <button class="btn-block-secondary" data-nav="channels">取消</button>
+          <button class="btn-block-danger" data-action="confirmUnbind">确认解绑此账号</button>
+        </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+      </div>
+    </div>
+    
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+        const UB_NAMES = { taobao: '淘宝', pdd: '拼多多', douyin: '抖音', jd: '京东', '1688': '1688' };
+        document.getElementById('ub-ch').textContent = UB_NAMES[getQuery('ch')] || '拼多多';
+        document.getElementById('ub-rem').textContent = getQuery('remark') || '小号A';
+        window.PAGE_ACTIONS = {
+          confirmUnbind: function() {
+            goToast('channels', '', '已解绑该账号，同渠道其他账号不受影响（演示）');
+          }
+        };
+        
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

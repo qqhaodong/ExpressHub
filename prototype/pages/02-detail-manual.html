@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>包裹详情（手动添加的单号） · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="home-pending-loc"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button></div>
+      <div class="nav-center"><div class="nav-title">包裹详情</div><div class="nav-subtitle">手动录入 · 本机跟踪</div></div>
+      <div class="nav-right"><button class="nav-link-btn" data-nav="modal-add-tracking">+ 再添加</button></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div id="manual-top-banner"></div>
+          <div class="detail-hero">
+            <div class="detail-prod-row">
+              <div class="prod-thumb" style="background:#E2E8F0;color:#334155">手</div>
+              <div style="flex:1;min-width:0">
+                <div class="detail-prod-title" id="m-hero-title">手动添加的包裹</div>
+                <div class="detail-shop" id="m-hero-sub">手动添加单号 · 不属于购物渠道账号</div>
+              </div>
+            </div>
+          </div>
+          <div id="m-hero-slot"></div>
+          <div class="info-section" id="m-edit-card" style="display:none">
+            <div class="info-sec-head"><span>补充 / 修改取件信息（改完点保存）</span></div>
+            <div style="padding:11px 13px;display:flex;flex-direction:column;gap:8px">
+              <div><div style="font-size:11.5px;color:#6E6E73;margin-bottom:4px">取件码</div><input class="form-input" id="m-code-edit" style="padding:8px 10px" /></div>
+              <div><div style="font-size:11.5px;color:#6E6E73;margin-bottom:4px">取件地点</div><input class="form-input" id="m-loc-edit" style="padding:8px 10px" placeholder="驿站或快递柜名称" /></div>
+              <div><div style="font-size:11.5px;color:#6E6E73;margin-bottom:4px">收件手机尾号</div>
+                <select class="form-input" id="m-tail-edit" style="padding:8px 10px">
+                  <option value="">暂不指定尾号</option><option value="8821">8821</option><option value="3609">3609</option><option value="1274">1274</option>
+                </select>
+              </div>
+              <div><div style="font-size:11.5px;color:#6E6E73;margin-bottom:4px">包裹备注名</div><input class="form-input" id="m-title-edit" style="padding:8px 10px" placeholder="备注这是什么东西" /></div>
+              <button class="btn-block-primary" style="height:40px;font-size:13.5px" data-action="saveManualEdits">保存修改（同步到列表卡片）</button>
+            </div>
+          </div>
+          <div class="info-section" id="m-kv-card"></div>
+          <div class="info-section">
+            <div class="info-sec-head"><span>这条单号怎么流转</span></div>
+            <div class="timeline">
+              <div class="tl-item latest"><div class="tl-time" id="m-state-time">本机录入</div><div class="tl-text" id="m-state-text">已加入本机跟踪列表</div></div>
+              <div class="tl-item"><div class="tl-time">下一步</div><div class="tl-text">取走后在下方点「我已取件」，会自动归档到「已取件」Tab（符合绑定后记录口径）</div></div>
+            </div>
+          </div>
+          <div class="text-note">说明：手动单号保存在本机，不参与渠道 Cookie 拉取。如未安装官方快递查询通道，物流状态以你手动维护为准。</div>
+        </div>
+        <div class="bottom-action-bar" id="m-action-bar"></div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+        const DEMO_M = {
+          id: '__demo__', tracking: 'SF1689998887771', courier: '顺丰速运',
+          group: 'pending', status_label: '待取件', code: '9-6-6688',
+          location: '菜鸟驿站（春熙路小区南门）', phone_tail: '8821',
+          title: '朋友寄来的顺丰礼物（示例单号）', sub_info: '示例数据 · 添加自己的单号后这里会换成你的'
+        };
+        let curM = null;
+
+        function getCurrentManual() {
+          const mid = getQuery('mid');
+          const all = getManualItems();
+          let found = all.find(x => x.id === mid);
+          return found ? found : Object.assign({}, DEMO_M);
+        }
+
+        function updateManualInStore(patch) {
+          if (curM.id === '__demo__') return false;
+          const all = getManualItems();
+          const idx = all.findIndex(x => x.id === curM.id);
+          if (idx >= 0) {
+            all[idx] = Object.assign({}, all[idx], patch);
+            saveManualItems(all);
+            curM = all[idx];
+            return true;
+          }
+          return false;
+        }
+
+        function renderManualDetail() {
+          curM = getCurrentManual();
+          const p = curM;
+          const grp = p.group || 'pending';
+          document.getElementById('m-hero-title').textContent = p.title || '手动单号包裹';
+          document.getElementById('m-hero-sub').textContent = '手动录入 · ' + p.courier + ' · 单号尾号 ' + p.tracking.slice(-4);
+
+          // 返回按钮跟随分类
+          const backTarget = grp === 'pending' ? 'home-pending-loc' : (grp === 'transit' ? 'home-transit' : 'home-picked');
+          const backBtn = document.querySelector('.nav-back');
+          if (backBtn) backBtn.setAttribute('data-nav', backTarget);
+
+          // 顶部提示
+          const bannerEl = document.getElementById('manual-top-banner');
+          if (p.id === '__demo__') {
+            bannerEl.innerHTML = '<div class="banner banner-blue" style="margin-top:10px"><span>这是<strong>手动单号详情示例</strong>。想加你自己的单号，点右上角「+ 再添加」即可，填完会真实进入列表。</span></div>';
+          } else if (getQuery('fresh') === '1') {
+            bannerEl.innerHTML = '<div class="banner banner-green" style="margin-top:10px"><span>✅ <b>添加成功！</b>已放进对应分类顶部的「手动添加的单号」分组里，可随时回来改取件码。</span></div>';
+          } else {
+            bannerEl.innerHTML = '';
+          }
+
+          // 大卡
+          const heroSlot = document.getElementById('m-hero-slot');
+          const locTxt = p.location || '取件地点待补充';
+          if (grp === 'pending') {
+            heroSlot.innerHTML = `
+              <div class="pickup-hero-card">
+                <div class="ph-label"><span>取件码（手动维护）</span><button class="ph-copy-btn" data-copy="${escHtml(p.code || '')}" data-copy-msg="已复制取件码 ${escHtml(p.code || '')}">复制</button></div>
+                <div class="pickup-hero-code" style="font-size:${(p.code||'').length>8?'26px':'38px'}">${escHtml(p.code || '待填码')}</div>
+                <div class="pickup-hero-loc">📍 ${escHtml(locTxt)} · 尾号 ${escHtml(p.phone_tail || '—')}</div>
+              </div>`;
+          } else if (grp === 'transit') {
+            heroSlot.innerHTML = `
+              <div class="pickup-hero-card pickup-hero-transit">
+                <div class="ph-label"><span>当前状态</span><span style="background:rgba(255,255,255,.22);padding:2px 8px;border-radius:10px;font-size:11px">手动跟踪</span></div>
+                <div style="font-size:26px;font-weight:800;margin:8px 0 10px">还在路上 · 运输中</div>
+                <div class="pickup-hero-loc">快递公司：${escHtml(p.courier)} ｜ 尾号 ${escHtml(p.phone_tail || '—')}</div>
+                <div class="pickup-hero-addr">到驿站拿到取件码后，点下方「已到驿站·补取件码」</div>
+              </div>`;
+          } else {
+            heroSlot.innerHTML = `
+              <div class="pickup-hero-card pickup-hero-picked">
+                <div class="ph-label"><span>已取件归档</span><span style="background:rgba(255,255,255,.22);padding:2px 8px;border-radius:10px;font-size:11px">手动标记</span></div>
+                <div style="font-size:25px;font-weight:800;margin:8px 0 8px">已记入「已取件」</div>
+                <div class="pickup-hero-loc">📍 ${escHtml(locTxt)} · 尾号 ${escHtml(p.phone_tail || '—')}</div>
+              </div>`;
+          }
+
+          // 编辑卡（待取件显示）
+          const editCard = document.getElementById('m-edit-card');
+          if (grp === 'pending') {
+            editCard.style.display = 'block';
+            document.getElementById('m-code-edit').value = p.code || '';
+            document.getElementById('m-loc-edit').value = p.location || '';
+            document.getElementById('m-tail-edit').value = p.phone_tail || '';
+            document.getElementById('m-title-edit').value = p.title || '';
+          } else {
+            editCard.style.display = 'none';
+          }
+
+          // KV 卡
+          document.getElementById('m-kv-card').innerHTML = `
+            <div class="info-sec-head"><span>单号信息</span><span style="font-size:11px;color:#475569;background:#F1F5F9;padding:2px 7px;border-radius:5px">手动单号</span></div>
+            <div class="kv-row"><span class="kv-k">快递单号</span><span class="kv-v">${escHtml(p.tracking)}<button class="mini-copy" data-copy="${escHtml(p.tracking)}" data-copy-msg="已复制单号 ${escHtml(p.tracking)}">复制</button></span></div>
+            <div class="kv-row"><span class="kv-k">快递公司</span><span class="kv-v">${escHtml(p.courier)}</span></div>
+            <div class="kv-row"><span class="kv-k">手机尾号</span><span class="kv-v">${p.phone_tail ? '尾号 ' + escHtml(p.phone_tail) : '暂未指定'}</span></div>
+            <div class="kv-row"><span class="kv-k">来源</span><span class="kv-v">用户手动录入本机</span></div>`;
+
+          document.getElementById('m-state-text').textContent = grp === 'pending' ? '当前为「待取件」：凭取件码去驿站领取' : (grp === 'transit' ? '当前为「在途」：还在运输途中' : '已完成取件并归档到「已取件」');
+
+          // 底部操作条
+          const bar = document.getElementById('m-action-bar');
+          if (grp === 'transit') {
+            bar.innerHTML = `
+              <div class="action-bar-top">
+                <button class="btn-sm-outline" data-action="moveToPending">已到驿站 · 补取件码</button>
+                <button class="btn-sm-outline" id="m-copy-btn" style="color:#6E6E73;border-color:#E5E5EA;background:#FAFAFA">复制单号</button>
+                <button class="btn-sm-outline" data-action="deleteManualBtn" id="m-del-btn" style="color:#E0342B;border-color:#FFD5D3;background:#FFF8F8">删除</button>
+              </div>
+              <button class="btn-block-primary" data-action="markManualPicked">我已取件 · 直接记入「已取件」</button>`;
+          } else if (grp === 'pending') {
+            bar.innerHTML = `
+              <div class="action-bar-top">
+                <button class="btn-sm-outline" id="m-copy-btn" style="color:#007AFF">复制快递单号</button>
+                <button class="btn-sm-outline" data-action="deleteManualBtn" id="m-del-btn" style="color:#E0342B;border-color:#FFD5D3;background:#FFF8F8">删除单号</button>
+              </div>
+              <button class="btn-block-primary" data-action="markManualPicked">✓ 我已取件（记入已取件）</button>`;
+          } else {
+            bar.innerHTML = `
+              <div class="row-btns">
+                <button class="btn-block-secondary" data-action="restoreManual">撤回：恢复到待取件</button>
+                <button class="btn-block-primary" data-nav="home-picked" style="background:#248A3D">返回已取件列表</button>
+              </div>`;
+          }
+          const cp = document.getElementById('m-copy-btn');
+          if (cp) { cp.setAttribute('data-copy', p.tracking); cp.setAttribute('data-copy-msg', '已复制快递单号'); }
+        }
+
+        renderManualDetail();
+
+        window.PAGE_ACTIONS = {
+          saveManualEdits: function() {
+            const code = (document.getElementById('m-code-edit').value || '').trim();
+            if (!code) { toast('取件码不能为空，还没拿到码可先放「在途」'); return; }
+            const patch = {
+              code: code,
+              location: (document.getElementById('m-loc-edit').value || '').trim() || '取件地点待补充',
+              phone_tail: document.getElementById('m-tail-edit').value,
+              title: (document.getElementById('m-title-edit').value || '').trim()
+            };
+            if (updateManualInStore(patch)) {
+              renderManualDetail();
+              toast('已保存！返回列表卡片也同步更新了');
+            } else {
+              toast('这是示例单号：请添加你自己的单号后再编辑保存');
+            }
+          },
+          moveToPending: function() {
+            if (!updateManualInStore({ group: 'pending', status_label: '待取件' })) {
+              toast('示例单号不可改状态，请先添加自己的单号'); return;
+            }
+            renderManualDetail();
+            toast('已转为「待取件」，请在上方填入取件码后点保存');
+          },
+          markManualPicked: function() {
+            if (!updateManualInStore({ group: 'picked', status_label: '已取件', sub_info: '刚刚 取件 · 手动标记' })) {
+              toast('示例单号不归档：点右上角「+ 再添加」添加真实单号试试');
+              return;
+            }
+            go('home-picked', 'added=manual');
+          },
+          restoreManual: function() {
+            updateManualInStore({ group: 'pending', status_label: '待取件', sub_info: '手动录入 · 已撤回已取件' });
+            goToast('home-pending-loc', '', '已撤回，该手动单号已恢复到「待取件」');
+          },
+          deleteManualBtn: function(btn) {
+            if (btn.dataset.confirm !== '1') {
+              btn.dataset.confirm = '1';
+              btn.textContent = '再点一次确认删除';
+              btn.style.background = '#E0342B';
+              btn.style.color = '#fff';
+              setTimeout(() => { if (document.body.contains(btn)) { btn.dataset.confirm=''; btn.textContent='删除单号'; btn.style.background='#FFF8F8'; btn.style.color='#E0342B'; } }, 3000);
+              return;
+            }
+            if (curM.id !== '__demo__') {
+              saveManualItems(getManualItems().filter(x => x.id !== curM.id));
+            }
+            const grp = curM.group || 'pending';
+            goToast(grp === 'transit' ? 'home-transit' : 'home-pending-loc', '', '已删除该手动单号');
+          }
+        };
+        
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+erDiagram
+    DEVICES ||--o{ SYNC_LOGS : "device_uuid 产生"
+    CHANNEL_ACCOUNTS ||--o{ PACKAGES : "client_account_id 归属（逻辑关联）"
+    PACKAGES ||--o| PICKUP_RECORDS : "client_pkg_id 一对一归档"
+
+    DEVICES {
+        BIGINT id PK
+        VARCHAR device_uuid UK "设备唯一UUID"
+        VARCHAR platform "ios/android/harmony"
+        VARCHAR os_version "iOS27/Android16/Harmony7"
+        VARCHAR app_version
+        DATETIME last_seen_at
+    }
+
+    CHANNEL_ACCOUNTS {
+        BIGINT id PK
+        VARCHAR owner_id "家庭/个人同步键"
+        VARCHAR client_account_id "客户端UUID"
+        VARCHAR channel "taobao/pdd/douyin/jd/1688"
+        VARCHAR remark_name "主号/小号备注"
+        VARCHAR platform_uid "平台用户标识"
+        VARCHAR status "bound/expired"
+        DATETIME last_sync_at
+        INT deleted "软删除标记"
+        DATETIME updated_at
+    }
+
+    PACKAGES {
+        BIGINT id PK
+        VARCHAR owner_id "归属键"
+        VARCHAR client_pkg_id UK "客户端包裹唯一ID"
+        VARCHAR account_client_id "来源账号ID"
+        VARCHAR channel
+        VARCHAR source_type "channel/manual"
+        VARCHAR tracking_no
+        VARCHAR courier
+        VARCHAR title
+        VARCHAR status_category "pending/transit"
+        VARCHAR status_label
+        VARCHAR location_name
+        VARCHAR pickup_code
+        VARCHAR phone_tail
+        INT is_baseline "是否首同步基线"
+        INT dirty "待上行标记"
+        DATETIME updated_at
+        INT deleted
+    }
+
+    PICKUP_RECORDS {
+        BIGINT id PK
+        VARCHAR owner_id
+        VARCHAR client_pkg_id "与包裹ID对应（幂等键）"
+        VARCHAR tracking_no
+        VARCHAR channel
+        VARCHAR location_name
+        VARCHAR phone_tail
+        VARCHAR pickup_code
+        DATETIME picked_at "取件时间"
+        VARCHAR picked_source "auto/manual"
+        VARCHAR time_source "platform/device"
+        DATETIME created_at
+    }
+
+    PHONE_PROFILES {
+        BIGINT id PK
+        VARCHAR owner_id
+        VARCHAR phone_tail "后四位"
+        VARCHAR remark "爱人/妈妈备注"
+        VARCHAR phone_mask "137****5566"
+        VARCHAR source "auto/manual"
+        TINYINT hidden
+        DATETIME updated_at
+    }
+
+    SYNC_LOGS {
+        BIGINT id PK
+        VARCHAR owner_id
+        VARCHAR device_uuid
+        VARCHAR account_client_id
+        VARCHAR channel
+        VARCHAR result_status "ok/fail"
+        VARCHAR fail_reason "cookie_expired/timeout"
+        VARCHAR fail_message
+        INT package_count
+        INT duration_ms
+        DATETIME created_at
+    }
+
+    USER_SETTINGS {
+        VARCHAR owner_id PK
+        VARCHAR setting_key PK "group_rule等"
+        TEXT setting_value
+        DATETIME updated_at
+    }

@@ -1,0 +1,33 @@
+flowchart LR
+    subgraph PHONE["手机设备容器边界（处理在手机本地）"]
+        UI["原生 UI 容器<br/>SwiftUI / Compose / ArkUI"]
+        subgraph K["共享内核与本地组件"]
+            AD["ChannelAdapter 解析器组"]
+            SE["SyncEngine 调度器"]
+            LS[("SQLite 本地库")]
+            KS[("Keychain / Keystore / Asset<br/>Cookie 安全存储")]
+        end
+        WV["系统 WebView 容器<br/>WKWebView / WebView / ArkWeb"]
+        UI --> SE
+        SE --> AD
+        SE <--> LS
+        AD --> WV
+        WV --> KS
+    end
+
+    EXT["外部电商平台（官方网页与移动接口）<br/>抖音 · 淘宝 · 拼多多 · 1688 · 京东"]
+
+    subgraph HOST["服务器 192.0.2.10（Docker Engine）"]
+        subgraph DC1["Docker 容器：express-api"]
+            C1["FastAPI 应用<br/>Uvicorn 进程 :8080"]
+        end
+        subgraph DC2["Docker 容器：express-mysql（或宿主机已有MySQL）"]
+            C2[("MySQL 8.0 实例 :3306")]
+        end
+        VOL[("Docker Volume: mysql_data<br/>持久化数据卷 + 定时备份")]
+        C1 --> C2
+        C2 --> VOL
+    end
+
+    WV -->|"带本机Cookie请求物流接口"| EXT
+    SE -->|"仅上报业务记录（JSON over HTTP/HTTPS）<br/>ApiKey + DeviceId"| C1

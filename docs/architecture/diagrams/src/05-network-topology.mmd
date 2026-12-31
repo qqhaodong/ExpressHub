@@ -1,0 +1,18 @@
+flowchart LR
+    subgraph C["客户端（三端手机）"]
+        U1["请求地址：http://192.0.2.10:8080/api/v1<br/>（正式自用可切换 https://192.0.2.10:8443/api/v1）"]
+        S1["必带请求头：<br/>X-Api-Key: 预共享密钥<br/>X-Device-Id: 设备UUID<br/>X-Owner-Key: 家庭/个人同步键"]
+    end
+
+    subgraph S["192.0.2.10 服务器"]
+        NAT["端口分流"]
+        P8080["TCP 8080：FastAPI HTTP 入口（Docker API 容器）<br/>开发联调默认开放"]
+        P8443["TCP 8443（可选）：HTTPS 入口<br/>自签证书 CN/SAN=IP:192.0.2.10<br/>App 内置证书公钥指纹 SSL Pinning"]
+        P3306["TCP 3306：MySQL 只监听 127.0.0.1 / Docker 内网<br/>公网防火墙 DROP 外部访问"]
+    end
+
+    U1 --> P8080
+    U1 -.可选加密.-> P8443
+    P8080 --> P3306
+    P8443 --> P3306
+    PC["本地电脑 Navicat / 命令行"] -->|"SSH 加密隧道（推荐）<br/>ssh -L 13306:127.0.0.1:3306 root@192.0.2.10"| P3306

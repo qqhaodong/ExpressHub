@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>快递聚合助手 · UI 视觉设计系统（现代金融科技风）</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: #EEF2F8; color: #101828; }
+.top-nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); border-bottom: 1px solid #E4E7EC; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; }
+.top-nav h1 { font-size: 18px; font-weight: 800; margin: 0; color: #0B1F4B; }
+.top-nav .sub { font-size: 12px; color: #667085; margin-top: 3px; }
+.top-links a { text-decoration: none; font-size: 12px; color: #1677FF; background: #F0F7FF; padding: 7px 12px; border-radius: 8px; margin-left: 8px; font-weight: 600; }
+.layout { display: flex; align-items: flex-start; }
+.side { width: 248px; flex-shrink: 0; position: sticky; top: 65px; max-height: calc(100vh - 65px); overflow-y: auto; padding: 16px 14px; background: #0B1F4B; color: #fff; min-height: calc(100vh - 65px); }
+.side h4 { font-size: 11px; color: #F4C97A; letter-spacing: 1px; margin: 8px 8px 8px; font-weight: 700; }
+.side a { display: block; color: rgba(255,255,255,.84); text-decoration: none; font-size: 12px; padding: 7px 10px; border-radius: 8px; margin-bottom: 2px; }
+.side a:hover { background: rgba(255,255,255,.12); color: #fff; }
+.main { flex: 1; min-width: 0; padding: 24px 28px 60px; }
+.spec-card { background: #fff; border-radius: 20px; padding: 24px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(11,31,75,.05); }
+.sec-h { font-size: 20px; font-weight: 800; margin: 0 0 6px; color: #0B1F4B; }
+.sec-sub { font-size: 13px; color: #667085; margin-bottom: 20px; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 14px; }
+.sw-item { border-radius: 14px; overflow: hidden; border: 1px solid #EAECF0; background: #fff; }
+.sw-color { height: 72px; padding: 10px; font-size: 12px; font-weight: 700; display: flex; align-items: flex-end; justify-content: space-between; }
+.sw-info { padding: 10px 12px; font-size: 11.5px; color: #475467; line-height: 1.5; }
+.sw-info b { display: block; color: #101828; font-size: 12.5px; margin-bottom: 2px; }
+.type-row { display: flex; align-items: baseline; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #F2F4F7; }
+.type-meta { font-size: 11.5px; color: #667085; background: #F8FAFC; padding: 4px 10px; border-radius: 6px; }
+.token-tags { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 24px; }
+.shot-card { background: #fff; border-radius: 22px; padding: 18px; box-shadow: 0 8px 26px rgba(11,31,75,.06); transition: transform .2s; }
+.shot-card:hover { transform: translateY(-3px); }
+.phone-frame { width: 390px; height: 844px; border-radius: 40px; overflow: hidden; margin: 0 auto; border: 8px solid #101828; box-shadow: 0 12px 30px rgba(11,31,75,.12); position: relative; background: #F5F7FB; cursor: zoom-in; }
+.phone-frame iframe { width: 390px; height: 844px; border: 0; display: block; pointer-events: none; }
+.shot-info { margin-top: 16px; }
+.shot-cat { font-size: 10.5px; color: #1677FF; background: #E6F4FF; padding: 3px 8px; border-radius: 6px; font-weight: 700; }
+.shot-title { font-size: 15px; font-weight: 800; margin: 8px 0 6px; color: #101828; }
+.shot-desc { font-size: 12px; color: #475467; line-height: 1.6; }
+.shot-links { margin-top: 10px; display: flex; gap: 10px; }
+.shot-links a { font-size: 11.5px; color: #1677FF; text-decoration: none; font-weight: 600; }
+.lightbox { display: none; position: fixed; inset: 0; background: rgba(8,26,64,.86); z-index: 999; align-items: center; justify-content: center; flex-direction: column; padding: 20px; }
+.lightbox.show { display: flex; }
+.lightbox img { height: 88vh; width: auto; border-radius: 28px; border: 6px solid #fff; box-shadow: 0 24px 60px rgba(0,0,0,.4); }
+.lb-close { margin-top: 12px; background: #1677FF; color: #fff; border: none; padding: 9px 24px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.badge-grid { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+</style>
+</head>
+<body>
+<div class="top-nav">
+  <div>
+    <h1>快递聚合助手 · UI 视觉设计系统 v1.0</h1>
+    <div class="sub">现代金融科技风（参照蚂蚁财富 / Ant Design 5：品牌蓝 #1677FF × 深海藏蓝 × 香槟金）｜功能 100% 参照交互原型</div>
+  </div>
+  <div class="top-links">
+    <a href="../tokens/design-tokens.json" target="_blank">Design Tokens JSON</a>
+    <a href="../../prototype/index.html" target="_blank">对比交互原型</a>
+    <a href="../../docs/ui/05-UI视觉设计规范.md" target="_blank">UI 规范文档</a>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="side">
+    <h4>设计规范 DESIGN SPEC</h4>
+    <a href="#spec-color">01 · 色彩体系与色板</a>
+    <a href="#spec-type">02 · 字体与数字排版</a>
+    <a href="#spec-comp">03 · 圆角阴影与核心组件</a>
+    <a href="#spec-asset">04 · 品牌图标与插画素材</a>
+    <h4 style="margin-top:20px">13 屏高保真视觉稿</h4>
+    <a href="#01-home-pending">01. 首页 · 待取件（默认）</a><a href="#02-home-group-phone">02. 首页 · 手机号 › 地点 分组</a><a href="#03-ptr-loading">03. 下拉刷新 · Loading 动效</a><a href="#04-refresh-fail">04. 刷新结果 · 失败账号提示</a><a href="#05-action-menu">05. 统一快捷菜单（三合一）</a><a href="#06-add-tracking">06. 手动添加单号弹窗</a><a href="#07-detail-pending">07. 包裹详情 · 取件码大卡</a><a href="#08-home-transit">08. 首页 · 在途快递</a><a href="#09-channels">09. 渠道与多账号管理</a><a href="#10-webview-login">10. 内置网页登录抓 Cookie</a><a href="#11-phone-notes">11. 尾号与备注（自动识别）</a><a href="#12-home-picked">12. 已取件（仅绑定后）</a><a href="#13-settings">13. 我的 · 设置首页</a>
+    <h4 style="margin-top:20px">切图交付 SLICES</h4>
+    <a href="../slices/README.md" target="_blank">切图使用说明 README</a>
+    <a href="../slices/slice-manifest.json" target="_blank">切图清单 manifest.json</a>
+  </aside>
+
+  <main class="main">
+    <!-- 色彩规范 -->
+    <section class="spec-card" id="spec-color">
+      <h2 class="sec-h">01 · 色彩体系（现代蚂蚁金融科技风）</h2>
+      <div class="sec-sub">设计思路：用「深海藏蓝 + 品牌蓝」传达金融级的专业与可信赖；用少量「香槟金」点亮取件码/核心指标（像蚂蚁财富高端卡一样克制用金，不艳俗）；日常列表保持大量留白与冷灰底，久看不累。</div>
+      <div class="swatches"><div class="sw-item"><div class="sw-color" style="background:#1677FF;color:#fff"><span>品牌主蓝</span><span>#1677FF</span></div><div class="sw-info"><b>#1677FF</b>按钮/选中态/链接（Ant 主色）</div></div><div class="sw-item"><div class="sw-color" style="background:#0B1F4B;color:#fff"><span>深海藏蓝</span><span>#0B1F4B</span></div><div class="sw-info"><b>#0B1F4B</b>金融概览卡主色</div></div><div class="sw-item"><div class="sw-color" style="background:#14388C;color:#fff"><span>深靛蓝</span><span>#14388C</span></div><div class="sw-info"><b>#14388C</b>金融卡渐变中段</div></div><div class="sw-item"><div class="sw-color" style="background:#F4C97A;color:#0B1F4B"><span>香槟金</span><span>#F4C97A</span></div><div class="sw-info"><b>#F4C97A</b>金融点缀/标签/光环</div></div><div class="sw-item"><div class="sw-color" style="background:#FFE1A8;color:#0B1F4B"><span>浅金高光</span><span>#FFE1A8</span></div><div class="sw-info"><b>#FFE1A8</b>深色卡上的标签高亮</div></div><div class="sw-item"><div class="sw-color" style="background:#F5F7FB;color:#101828"><span>页面冷灰底</span><span>#F5F7FB</span></div><div class="sw-info"><b>#F5F7FB</b>全局背景色</div></div><div class="sw-item"><div class="sw-color" style="background:#00A86B;color:#fff"><span>蚂蚁金融绿</span><span>#00A86B</span></div><div class="sw-info"><b>#00A86B</b>已取件/成功状态</div></div><div class="sw-item"><div class="sw-color" style="background:#E66A00;color:#fff"><span>待取暖橙</span><span>#E66A00</span></div><div class="sw-info"><b>#E66A00</b>待取件状态强调</div></div><div class="sw-item"><div class="sw-color" style="background:#F5222D;color:#fff"><span>警示红</span><span>#F5222D</span></div><div class="sw-info"><b>#F5222D</b>失败/解绑/危险操作</div></div><div class="sw-item"><div class="sw-color" style="background:#101828;color:#fff"><span>主文字墨蓝</span><span>#101828</span></div><div class="sw-info"><b>#101828</b>标题与正文主色</div></div></div>
+      <div style="margin-top:18px;font-size:13px;font-weight:700;color:#0B1F4B;margin-bottom:8px">深色金融主视觉背景预览（`bg_finance_header`）</div>
+      <div style="border-radius:18px;overflow:hidden;width:375px;box-shadow:0 12px 28px rgba(11,31,75,.2)"><svg width="375" height="210" viewBox="0 0 375 236" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fin_bg_375" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081A40"/><stop offset="55%" stop-color="#12367F"/><stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+    <radialGradient id="fin_bg_375_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4C97A" stop-opacity=".32"/><stop offset="100%" stop-color="#F4C97A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="375" height="236" fill="url(#fin_bg_375)"/>
+  <circle cx="335" cy="36" r="95" fill="url(#fin_bg_375_glow)"/>
+  <circle cx="328" cy="42" r="64" fill="none" stroke="#F4C97A" stroke-opacity=".28" stroke-width="1.2"/>
+  <circle cx="328" cy="42" r="88" fill="none" stroke="#F4C97A" stroke-opacity=".14" stroke-width="1"/>
+  <path d="M-20 188 Q120 140 250 196 T420 170" fill="none" stroke="#F4C97A" stroke-opacity=".18" stroke-width="1.5"/>
+  <path d="M-20 206 Q140 164 270 214 T420 198" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="1"/>
+</svg></div>
+    </section>
+
+    <!-- 字体规范 -->
+    <section class="spec-card" id="spec-type">
+      <h2 class="sec-h">02 · 字体字号阶梯与金融数字对齐</h2>
+      <div class="sec-sub">所有金额、件数、取件码等数字启用等宽数字特性 <code>font-variant-numeric: tabular-nums</code>，避免刷新数字时跳动错位（iOS 用等宽数字字体属性，Android/鸿蒙同理设置 tabularNums）。</div>
+      <div class="type-row"><div><span style="font-size:40px;font-weight:800;color:#0B3D91;font-variant-numeric:tabular-nums;letter-spacing:2px">8-3-2106</span></div><span class="type-meta">取件码大卡 40px / 800 · 详情英雄卡核心数字</span></div>
+      <div class="type-row"><div><span style="font-size:24px;font-weight:700">快递聚合</span></div><span class="type-meta">页面大标题 24px / 700</span></div>
+      <div class="type-row"><div><span style="font-size:16px;font-weight:700">菜鸟驿站（春熙路小区南门）</span></div><span class="type-meta">卡片标题 16px / 700</span></div>
+      <div class="type-row"><div><span style="font-size:14px;font-weight:600">景德镇手作陶瓷马克杯 350ml</span></div><span class="type-meta">商品名/按钮 14px / 600</span></div>
+      <div class="type-row"><div><span style="font-size:13px">锦江区春熙路小区南门东侧 12 号商铺</span></div><span class="type-meta">正文信息 13px / 400</span></div>
+      <div class="type-row"><div><span style="font-size:11px;color:#667085;font-weight:500">已入库 2 小时 · 免费保管中 · 138****8821</span></div><span class="type-meta">辅助说明 11px / 500 · #667085</span></div>
+      <div class="type-row" style="border:none"><div><span style="font-size:20px;font-weight:800;color:#101828;font-variant-numeric:tabular-nums">7</span> <span style="font-size:12px;color:#98A2B3">/ 8 正常账号</span></div><span class="type-meta">概览指标数字 20px / 800（tabular-nums）</span></div>
+    </section>
+
+    <!-- 组件规范 -->
+    <section class="spec-card" id="spec-comp">
+      <h2 class="sec-h">03 · 圆角、阴影与核心组件状态</h2>
+      <div class="sec-sub">统一圆角体系（卡片 14~16px、按钮 12px、弹窗 20~24px）与弥散轻阴影（无生硬描边）。</div>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <button class="f-btn-primary" style="padding:0 22px;height:44px">主按钮 · 品牌蓝 #1677FF</button>
+        <button class="f-btn-soft" style="padding:0 20px;height:44px">次按钮 · 浅灰填充</button>
+        <button style="padding:0 20px;height:44px;border-radius:12px;background:#FFF1F0;color:#F5222D;font-size:13px;font-weight:700">危险按钮 · 清空/解绑</button>
+        <span class="f-st st-pend">待取件</span>
+        <span class="f-st st-tr">运输中</span>
+        <span class="f-st st-pk">已取件</span>
+        <span class="f-tag-acct">主号</span>
+        <span class="f-tail">尾号 8821</span>
+      </div>
+      <div class="type-row" style="margin-top:14px;border:none"><div style="display:flex;gap:10px;flex-wrap:wrap"><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.3 3.3a1.5 1.5 0 0 1 1.4 0l7.2 3.6a1.2 1.2 0 0 1 0 2.1L13 12.4a1.8 1.8 0 0 1-1.6 0L3.8 9a1.2 1.2 0 0 1 0-2.1l7.5-3.6Z" fill="#98A2B3" opacity=".45"/><path d="M3.5 11.2 11.2 15a1.6 1.6 0 0 0 1.6 0l7.7-3.8v5.5a1.5 1.5 0 0 1-.9 1.4L12.4 21a1 1 0 0 1-.8 0l-7.2-3.5a1.5 1.5 0 0 1-.9-1.4v-5.4Z" fill="#98A2B3"/></svg></span><span style="font-size:12px;font-weight:600;color:#667085">快递（未选）</span></div><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.3 3.3a1.5 1.5 0 0 1 1.4 0l7.2 3.6a1.2 1.2 0 0 1 0 2.1L13 12.4a1.8 1.8 0 0 1-1.6 0L3.8 9a1.2 1.2 0 0 1 0-2.1l7.5-3.6Z" fill="#1677FF" opacity=".45"/><path d="M3.5 11.2 11.2 15a1.6 1.6 0 0 0 1.6 0l7.7-3.8v5.5a1.5 1.5 0 0 1-.9 1.4L12.4 21a1 1 0 0 1-.8 0l-7.2-3.5a1.5 1.5 0 0 1-.9-1.4v-5.4Z" fill="#1677FF"/></svg></span><span style="font-size:12px;font-weight:600;color:#1677FF">快递（选中）</span></div><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5 21 7.5v1L12 13.5 3 8.5v-1L12 2.5Z" fill="#98A2B3"/><path d="m3.2 11.5 8.4 4.2a1 1 0 0 0 .8 0l8.4-4.2 1.2.7v1l-9.6 4.8a1 1 0 0 1-.8 0L2 13.2v-1l1.2-.7Z" fill="#98A2B3" opacity=".55"/><path d="m3.2 16 8.4 4.2a1 1 0 0 0 .8 0l8.4-4.2 1.2.7v.6a1 1 0 0 1-.5.8l-9.1 3.7a1.5 1.5 0 0 1-1.2 0l-9.1-3.7a1 1 0 0 1-.5-.8v-.6l1.6-1.2Z" fill="#98A2B3" opacity=".3"/></svg></span><span style="font-size:12px;font-weight:600;color:#667085">渠道（未选）</span></div><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5 21 7.5v1L12 13.5 3 8.5v-1L12 2.5Z" fill="#1677FF"/><path d="m3.2 11.5 8.4 4.2a1 1 0 0 0 .8 0l8.4-4.2 1.2.7v1l-9.6 4.8a1 1 0 0 1-.8 0L2 13.2v-1l1.2-.7Z" fill="#1677FF" opacity=".55"/><path d="m3.2 16 8.4 4.2a1 1 0 0 0 .8 0l8.4-4.2 1.2.7v.6a1 1 0 0 1-.5.8l-9.1 3.7a1.5 1.5 0 0 1-1.2 0l-9.1-3.7a1 1 0 0 1-.5-.8v-.6l1.6-1.2Z" fill="#1677FF" opacity=".3"/></svg></span><span style="font-size:12px;font-weight:600;color:#1677FF">渠道（选中）</span></div><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="7.5" r="4.5" fill="#98A2B3"/><path d="M4 20a8 8 0 0 1 16 0 1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" fill="#98A2B3" opacity=".65"/></svg></span><span style="font-size:12px;font-weight:600;color:#667085">我的（未选）</span></div><div style="display:flex;align-items:center;gap:5px;padding:7px 12px;border-radius:10px;background:#F8FAFC"><span><svg width="22" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="7.5" r="4.5" fill="#1677FF"/><path d="M4 20a8 8 0 0 1 16 0 1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" fill="#1677FF" opacity=".65"/></svg></span><span style="font-size:12px;font-weight:600;color:#1677FF">我的（选中）</span></div></div></div>
+      <div style="margin-top:8px;font-size:12px;color:#667085">Tab 图标切图：未选态灰色 #98A2B3、选中态品牌蓝 #1677FF 半透明叠加填充，已按 1x/2x/3x 切好 PNG 放在三端工程目录。</div>
+    </section>
+
+    <!-- 品牌素材 -->
+    <section class="spec-card" id="spec-asset">
+      <h2 class="sec-h">04 · 品牌徽标、功能图标与插画素材（已切图）</h2>
+      <div class="sec-sub">所有素材 SVG 原稿在 <code>design/src/svg/</code>；三端可直接导入的 PNG 切图在 <code>design/slices/</code> 下按平台分好目录。</div>
+      <div class="badge-grid"><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_taobao_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF7A1A"/><stop offset="100%" stop-color="#FF5000"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_taobao_56)"/><text x="36" y="47" text-anchor="middle" font-family="PingFang SC, HarmonyOS Sans SC, sans-serif" font-size="38" font-weight="800" fill="#ffffff">淘</text></svg></div><div style="font-size:11px;color:#475467">淘宝</div></div><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_pdd_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF4B4B"/><stop offset="100%" stop-color="#E02E24"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_pdd_56)"/><text x="36" y="47" text-anchor="middle" font-family="PingFang SC, HarmonyOS Sans SC, sans-serif" font-size="38" font-weight="800" fill="#ffffff">拼</text></svg></div><div style="font-size:11px;color:#475467">拼多多</div></div><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_douyin_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#23283D"/><stop offset="100%" stop-color="#161823"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_douyin_56)"/><g transform="translate(17 14)"><path d="M17 4c.6 4.2 3 6.8 7 7.2v5c-2.7 0-5-1-6.8-2.5v6.6c0 6.2-4.5 10-10 10-5 0-8.8-3.6-8.8-8.4 0-5.2 4.4-9 10-8.6v5.1c-2.6-.4-4.8 1.2-4.8 3.5 0 2 1.5 3.3 3.6 3.3 2.3 0 3.8-1.6 3.8-4.8V4H17Z" transform="translate(-3.2 0.8)" fill="#25F4EE"/><path d="M17 4c.6 4.2 3 6.8 7 7.2v5c-2.7 0-5-1-6.8-2.5v6.6c0 6.2-4.5 10-10 10-5 0-8.8-3.6-8.8-8.4 0-5.2 4.4-9 10-8.6v5.1c-2.6-.4-4.8 1.2-4.8 3.5 0 2 1.5 3.3 3.6 3.3 2.3 0 3.8-1.6 3.8-4.8V4H17Z" transform="translate(3.2 -0.8)" fill="#FE2C55"/><path d="M17 4c.6 4.2 3 6.8 7 7.2v5c-2.7 0-5-1-6.8-2.5v6.6c0 6.2-4.5 10-10 10-5 0-8.8-3.6-8.8-8.4 0-5.2 4.4-9 10-8.6v5.1c-2.6-.4-4.8 1.2-4.8 3.5 0 2 1.5 3.3 3.6 3.3 2.3 0 3.8-1.6 3.8-4.8V4H17Z" fill="#ffffff"/></g></svg></div><div style="font-size:11px;color:#475467">抖音</div></div><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_jd_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF3B30"/><stop offset="100%" stop-color="#D61B1B"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_jd_56)"/><text x="36" y="47" text-anchor="middle" font-family="PingFang SC, HarmonyOS Sans SC, sans-serif" font-size="38" font-weight="800" fill="#ffffff">京</text></svg></div><div style="font-size:11px;color:#475467">京东</div></div><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_1688_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF6A00"/><stop offset="100%" stop-color="#EA3C00"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_1688_56)"/><text x="36" y="46" text-anchor="middle" font-family="PingFang SC, HarmonyOS Sans SC, sans-serif" font-size="30" font-weight="800" fill="#ffffff">16</text></svg></div><div style="font-size:11px;color:#475467">1688</div></div><div style="text-align:center"><div style="width:56px;height:56px;margin:0 auto 5px"><svg width="56" height="56" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad_channel_manual_56" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#667085"/><stop offset="100%" stop-color="#344054"/></linearGradient></defs><rect width="72" height="72" rx="18" fill="url(#grad_channel_manual_56)"/><text x="36" y="47" text-anchor="middle" font-family="PingFang SC, HarmonyOS Sans SC, sans-serif" font-size="38" font-weight="800" fill="#ffffff">手</text></svg></div><div style="font-size:11px;color:#475467">手动</div></div></div>
+      <div style="display:flex;align-items:center;gap:24px;margin-top:20px;flex-wrap:wrap">
+        <div style="width:102px;height:102px;border-radius:24px;overflow:hidden;box-shadow:0 8px 24px rgba(11,31,75,.25)"><svg width="96" height="96" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="appbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F4B"/><stop offset="55%" stop-color="#14388C"/><stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+    <linearGradient id="boxfront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E6F4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="226" fill="url(#appbg)"/>
+  <circle cx="830" cy="190" r="230" fill="#F4C97A" opacity=".12"/>
+  <polygon points="512,214 778,348 512,486 246,348" fill="#F4C97A"/>
+  <polygon points="246,348 512,486 512,772 246,634" fill="url(#boxfront)"/>
+  <polygon points="778,348 512,486 512,772 778,634" fill="#CFE6FF"/>
+  <polygon points="444,258 546,258 620,460 512,500 404,460" fill="#1677FF"/>
+  <circle cx="742" cy="734" r="138" fill="#00B578" stroke="#0B1F4B" stroke-width="18"/>
+  <path d="m680 736 42 42 84-88" stroke="#ffffff" stroke-width="34" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        <div style="text-align:center"><div style="background:#F8FAFC;border-radius:12px;padding:10px;display:inline-block"><svg width="180" height="110" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" style="font-family:PingFang SC,sans-serif">
+    <circle cx="180" cy="115" r="82" fill="#E6F4FF"/>
+    <circle cx="180" cy="115" r="104" fill="none" stroke="#D6E8FF" stroke-width="1.5" stroke-dasharray="5 6"/>
+    <polygon points="112,100 180,76 248,100 180,126" fill="#FFE4B5"/>
+    <polygon points="112,100 180,126 180,176 112,148" fill="#F4C97A"/>
+    <polygon points="248,100 180,126 180,176 248,148" fill="#E8B45A"/>
+    <polygon points="160,82 196,82 180,126 144,126" fill="#1677FF" opacity=".9"/>
+    <rect x="118" y="64" width="54" height="36" rx="6" fill="#ffffff" transform="rotate(-12 145 82)" opacity=".95"/>
+    <circle cx="242" cy="68" r="28" fill="#ffffff" stroke="#1677FF" stroke-width="6"/>
+    <line x1="263" y1="88" x2="282" y2="106" stroke="#1677FF" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="242" cy="68" r="18" fill="#E6F4FF"/>
+    <path d="M236 68h12M242 62v12" stroke="#1677FF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="96" cy="66" r="5" fill="#F4C97A"/><circle cx="270" cy="150" r="6" fill="#1677FF" opacity=".4"/>
+</svg></div><div style="font-size:11px;color:#667085;margin-top:4px">illus_empty_packages</div></div><div style="text-align:center"><div style="background:#F8FAFC;border-radius:12px;padding:10px;display:inline-block"><svg width="180" height="110" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" style="font-family:PingFang SC,sans-serif">
+    <circle cx="180" cy="112" r="92" fill="#EEF5FF"/>
+    <ellipse cx="180" cy="120" rx="130" ry="48" fill="none" stroke="#1677FF" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5"/>
+    <rect x="134" y="36" width="92" height="156" rx="18" fill="#0B1F4B"/>
+    <rect x="140" y="44" width="80" height="138" rx="12" fill="#ffffff"/>
+    <rect x="152" y="56" width="56" height="12" rx="6" fill="#1677FF"/>
+    <rect x="150" y="76" width="60" height="22" rx="6" fill="#E6F4FF"/>
+    <rect x="150" y="104" width="60" height="22" rx="6" fill="#F2F4F7"/>
+    <rect x="150" y="132" width="60" height="22" rx="6" fill="#F2F4F7"/>
+    <rect x="58" y="60" width="48" height="48" rx="13" fill="#FF5000"/><text x="82" y="91" text-anchor="middle" font-size="24" font-weight="800" fill="#fff" font-family="PingFang SC">淘</text>
+    <rect x="252" y="60" width="48" height="48" rx="13" fill="#E02E24"/><text x="276" y="91" text-anchor="middle" font-size="24" font-weight="800" fill="#fff" font-family="PingFang SC">拼</text>
+    <rect x="60" y="134" width="46" height="46" rx="12" fill="#E1251B"/><text x="83" y="164" text-anchor="middle" font-size="23" font-weight="800" fill="#fff" font-family="PingFang SC">京</text>
+    <circle cx="268" cy="150" r="24" fill="#00B578"/><path d="m257 150 7 7 15-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div><div style="font-size:11px;color:#667085;margin-top:4px">illus_bind_channel</div></div><div style="text-align:center"><div style="background:#F8FAFC;border-radius:12px;padding:10px;display:inline-block"><svg width="180" height="110" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" style="font-family:PingFang SC,sans-serif">
+    <circle cx="180" cy="112" r="86" fill="#FFF6EB"/>
+    <path d="M112 146h126a28 28 0 0 0 6-55.3A42 42 0 0 0 162 74a36 36 0 0 0-62 32 26 26 0 0 0 12 40Z" fill="#ffffff" stroke="#FCD9B0" stroke-width="2"/>
+    <circle cx="180" cy="118" r="26" fill="#FF7A00"/>
+    <path d="M180 106v16M180 128h.01" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M136 166h88" stroke="#FF7A00" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round" opacity=".5"/>
+    <circle cx="112" cy="78" r="6" fill="#E8B45A" opacity=".7"/><circle cx="256" cy="92" r="5" fill="#1677FF" opacity=".5"/>
+</svg></div><div style="font-size:11px;color:#667085;margin-top:4px">illus_load_failed</div></div><div style="text-align:center"><div style="background:#F8FAFC;border-radius:12px;padding:10px;display:inline-block"><svg width="180" height="110" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" style="font-family:PingFang SC,sans-serif">
+    <circle cx="180" cy="110" r="88" fill="#E6F4FF"/>
+    <path d="M180 34 114 60v48c0 42 28 68 66 84 38-16 66-42 66-84V60l-66-26Z" fill="url(#shieldGrad)"/>
+    <defs><linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1D5BD6"/><stop offset="100%" stop-color="#0B1F4B"/></linearGradient></defs>
+    <rect x="156" y="100" width="48" height="40" rx="10" fill="#ffffff"/>
+    <path d="M166 100V88a14 14 0 0 1 28 0v12" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="180" cy="118" r="5" fill="#1677FF"/><rect x="177.5" y="118" width="5" height="12" rx="2" fill="#1677FF"/>
+    <circle cx="248" cy="58" r="18" fill="#E8B45A"/><path d="m240 58 5 5 11-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</svg></div><div style="font-size:11px;color:#667085;margin-top:4px">illus_login_shield</div></div>
+      </div>
+      <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:8px">
+        <div title="plus" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 5v14M5 12h14"/></svg></div><div title="filter" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div><div title="refresh" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></div><div title="menu" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div><div title="location" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20 10.5c0 5.5-8 11-8 11s-8-5.5-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.5" r="2.8"/></svg></div><div title="copy" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="8.5" y="8.5" width="12" height="12" rx="3"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></svg></div><div title="search" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="10.8" cy="10.8" r="7"/><path d="m20 20-3.8-3.8"/></svg></div><div title="chevron_right" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m9 5 7 7-7 7"/></svg></div><div title="chevron_down" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m5 9 7 7 7-7"/></svg></div><div title="shield" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 3 4.5 6v5.5c0 4.8 3.2 8 7.5 9.5 4.3-1.5 7.5-4.7 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></div><div title="bell" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 7.5-2.5 7.5h17S18 15 18 9"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg></div><div title="person" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg></div><div title="people" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M17.5 14.5a6.5 6.5 0 0 1 4 5.5"/></svg></div><div title="clock" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div title="check_circle" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.7 2.7L16.5 9"/></svg></div><div title="alert" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M10.3 4.2 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg></div><div title="close" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m6 6 12 12M18 6 6 18"/></svg></div><div title="truck" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h10A1.5 1.5 0 0 1 16 6.5V17H3V6.5Z"/><path d="M16 9h3.2L22 12.5V17h-6"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></div><div title="box" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 3 3.5 7.2v9.6L12 21l8.5-4.2V7.2L12 3Z"/><path d="m3.5 7.2 8.5 4.2 8.5-4.2M12 21v-9.6"/></svg></div><div title="home" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m3 10 9-7 9 7v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20V10Z"/><path d="M9.5 21v-7h5v7"/></svg></div><div title="layers" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="m12 3 9 4.8-9 4.8-9-4.8L12 3Z"/><path d="m3 12.5 9 4.8 9-4.8M3 17l9 4.8 9-4.8"/></svg></div><div title="link" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg></div><div title="phone" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></div><div title="trash" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/><path d="M10 11v5M14 11v5"/></svg></div><div title="lock" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="4.5" y="10.5" width="15" height="10.5" rx="3"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v3"/></svg></div><div title="share" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 15V3M8.5 6.5 12 3l3.5 3.5"/><path d="M5 12.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6.5"/></svg></div><div title="sliders" style="padding:8px;border-radius:10px;background:#F8FAFC;border:1px solid #F2F4F7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="8" cy="18" r="2" fill="currentColor"/></svg></div>
+      </div>
+    </section>
+
+    <!-- 13 屏画廊 -->
+    <div style="margin:26px 0 16px">
+      <h2 class="sec-h">高保真 UI 设计稿画廊（共 13 屏）</h2>
+      <div class="sec-sub">每屏功能与交互流程均对应现有原型，仅视觉风格升级为现代金融科技风。点击手机画框可放大查看整屏高清效果。</div>
+    </div>
+    <div class="gallery">
+        <div class="shot-card" id="01-home-pending">
+          <div class="phone-frame" onclick="openLb('../exports/01-home-pending.png')">
+            <iframe src="screens.html?s=01-home-pending" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">快递首页</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">01. 首页 · 待取件（默认）</div>
+            <div class="shot-desc">深海军蓝金融概览卡 + 品牌蓝取件码胶囊；地点 › 手机号两级分组；右上角合并为唯一「菜单」入口。</div>
+            <div class="shot-links">
+              <a href="../exports/01-home-pending.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=01-home-pending" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="02-home-group-phone">
+          <div class="phone-frame" onclick="openLb('../exports/02-home-group-phone.png')">
+            <iframe src="screens.html?s=02-home-group-phone" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">快递首页</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">02. 首页 · 手机号 › 地点 分组</div>
+            <div class="shot-desc">切换分组上下级为手机号优先，组标题同步展示尾号备注名（如「我本人」「爱人」）。</div>
+            <div class="shot-links">
+              <a href="../exports/02-home-group-phone.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=02-home-group-phone" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="03-ptr-loading">
+          <div class="phone-frame" onclick="openLb('../exports/03-ptr-loading.png')">
+            <iframe src="screens.html?s=03-ptr-loading" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">刷新体验</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">03. 下拉刷新 · Loading 动效</div>
+            <div class="shot-desc">嵌入列表顶部不遮挡包裹；旋转环 + 3/8 实时计数 + 渐变进度条 + 8 账号小胶囊矩阵状态反馈。</div>
+            <div class="shot-links">
+              <a href="../exports/03-ptr-loading.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=03-ptr-loading" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="04-refresh-fail">
+          <div class="phone-frame" onclick="openLb('../exports/04-refresh-fail.png')">
+            <iframe src="screens.html?s=04-refresh-fail" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">刷新体验</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">04. 刷新结果 · 失败账号提示</div>
+            <div class="shot-desc">明确点名失败账号（拼多多·小号A Cookie失效 / 淘宝·小号 网络超时），按原因区分重登与重试按钮。</div>
+            <div class="shot-links">
+              <a href="../exports/04-refresh-fail.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=04-refresh-fail" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="05-action-menu">
+          <div class="phone-frame" onclick="openLb('../exports/05-action-menu.png')">
+            <iframe src="screens.html?s=05-action-menu" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">首页导航</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">05. 统一快捷菜单（三合一）</div>
+            <div class="shot-desc">添加快递、筛选快递、刷新快递三合一底部动作面板；蓝/橙/绿三色功能图标提升辨识度。</div>
+            <div class="shot-links">
+              <a href="../exports/05-action-menu.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=05-action-menu" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="06-add-tracking">
+          <div class="phone-frame" onclick="openLb('../exports/06-add-tracking.png')">
+            <iframe src="screens.html?s=06-add-tracking" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">手动单号</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">06. 手动添加单号弹窗</div>
+            <div class="shot-desc">自动识别快递公司；在途/已到驿站切换；尾号支持快捷标签并可直接填新手机号自动取后四位。</div>
+            <div class="shot-links">
+              <a href="../exports/06-add-tracking.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=06-add-tracking" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="07-detail-pending">
+          <div class="phone-frame" onclick="openLb('../exports/07-detail-pending.png')">
+            <iframe src="screens.html?s=07-detail-pending" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">包裹详情</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">07. 包裹详情 · 取件码大卡</div>
+            <div class="shot-desc">黑金卡质感取件码英雄卡（深海蓝渐变+香槟金光晕+等宽超大数字）；清晰展示所属账号与轨迹。</div>
+            <div class="shot-links">
+              <a href="../exports/07-detail-pending.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=07-detail-pending" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="08-home-transit">
+          <div class="phone-frame" onclick="openLb('../exports/08-home-transit.png')">
+            <iframe src="screens.html?s=08-home-transit" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">快递首页</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">08. 首页 · 在途快递</div>
+            <div class="shot-desc">在途 ETA 浅蓝胶囊替代取件码；「当前/预计」位置标签避免误解；状态分运输中/派送中/已揽收。</div>
+            <div class="shot-links">
+              <a href="../exports/08-home-transit.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=08-home-transit" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="09-channels">
+          <div class="phone-frame" onclick="openLb('../exports/09-channels.png')">
+            <iframe src="screens.html?s=09-channels" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">多账号</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">09. 渠道与多账号管理</div>
+            <div class="shot-desc">5 渠道分组挂多账号（上限 3 个），一号一格独立 Cookie；小号失效标注不影响主号与妈妈号。</div>
+            <div class="shot-links">
+              <a href="../exports/09-channels.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=09-channels" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="10-webview-login">
+          <div class="phone-frame" onclick="openLb('../exports/10-webview-login.png')">
+            <iframe src="screens.html?s=10-webview-login" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">渠道账号</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">10. 内置网页登录抓 Cookie</div>
+            <div class="shot-desc">强调独立隔离环境防顶号；密码交给官方网页，Cookie 存本机钥匙串，只有记录进远端库。</div>
+            <div class="shot-links">
+              <a href="../exports/10-webview-login.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=10-webview-login" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="11-phone-notes">
+          <div class="phone-frame" onclick="openLb('../exports/11-phone-notes.png')">
+            <iframe src="screens.html?s=11-phone-notes" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">设置与尾号</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">11. 尾号与备注（自动识别）</div>
+            <div class="shot-desc">尾号自动从物流面单读取无需配置；绿色来源标识；支持改备注与隐藏陌生尾号。</div>
+            <div class="shot-links">
+              <a href="../exports/11-phone-notes.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=11-phone-notes" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="12-home-picked">
+          <div class="phone-frame" onclick="openLb('../exports/12-home-picked.png')">
+            <iframe src="screens.html?s=12-home-picked" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">快递首页</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">12. 已取件（仅绑定后）</div>
+            <div class="shot-desc">明确说明只记绑定后完成取件的包裹，归档记录已同步到远端数据库，重装换机不丢。</div>
+            <div class="shot-links">
+              <a href="../exports/12-home-picked.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=12-home-picked" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="shot-card" id="13-settings">
+          <div class="phone-frame" onclick="openLb('../exports/13-settings.png')">
+            <iframe src="screens.html?s=13-settings" loading="lazy" scrolling="no"></iframe>
+          </div>
+          <div class="shot-info">
+            <span class="shot-cat">设置</span> <span style="font-size:11px;color:#98A2B3">390 × 844 pt（逻辑分辨率）</span>
+            <div class="shot-title">13. 我的 · 设置首页</div>
+            <div class="shot-desc">现代蓝金头部卡展示远端库连接状态；统一开关与列表规范。</div>
+            <div class="shot-links">
+              <a href="../exports/13-settings.png" target="_blank">↗ 查看整屏 2x 高清 PNG</a>
+              <a href="screens.html?s=13-settings" target="_blank">↗ 单独打开本屏</a>
+            </div>
+          </div>
+        </div>
+        </div>
+  </main>
+</div>
+
+<div class="lightbox" id="lb" onclick="if(event.target===this)closeLb()">
+  <img id="lb-img" src="" alt="UI 设计稿放大预览">
+  <button class="lb-close" onclick="closeLb()">关闭预览 ✕</button>
+</div>
+<script>
+function openLb(src) { document.getElementById('lb-img').src = src; document.getElementById('lb').classList.add('show'); }
+function closeLb() { document.getElementById('lb').classList.remove('show'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>

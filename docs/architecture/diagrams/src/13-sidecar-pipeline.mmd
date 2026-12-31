@@ -1,0 +1,15 @@
+flowchart LR
+    SRC["三端源码工程<br/>ios/ · android/ · harmony/"] --> B1["iOS 构建<br/>Xcode Archive 导出 IPA"]
+    SRC --> B2["Android 构建<br/>Gradle assembleRelease"]
+    SRC --> B3["鸿蒙 7 构建<br/>DevEco Studio Build Hap"]
+
+    B1 --> S1["无付费证书侧载方案<br/>SideStore / AltStore + 个人免费 Apple ID<br/>7天签名 · SideStore 本地VPN自动续签"]
+    B2 --> S2["自签 Release APK（自建 keystore）<br/>手机直接点击安装 或 adb install -r<br/>无需开发者证书审批"]
+    B3 --> S3["免费调试证书侧载方案<br/>DevEco 自动签名调试 HAP（绑定设备UDID）<br/>hdc install 或 DevEco 直接安装"]
+
+    S1 --> RUN["安装到手机首次启动"]
+    S2 --> RUN
+    S3 --> RUN
+
+    RUN --> SYNC["登录/配置后连接 Docker API<br/>http://192.0.2.10:8080/api/v1"]
+    SYNC --> REC["从远端 MySQL 拉取历史记录恢复<br/>换机 / 7天重签覆盖 / 卸载重装均不丢记录"]

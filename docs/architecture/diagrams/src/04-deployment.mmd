@@ -1,0 +1,33 @@
+flowchart TB
+    subgraph D1["iPhone 设备（iOS 27）"]
+        IPA1["ExpressHub.app（IPA 自签）<br/>SideStore / AltStore 个人 Apple ID 签名"]
+        SIDE["SideStore 本地续签服务<br/>免费证书 7 天自动续期（Wi-Fi/本地VPN）"]
+        IPA1 --> SIDE
+    end
+
+    subgraph D2["Android 设备（Android 16）"]
+        APK["ExpressHub.apk<br/>自建 keystore 自签 · 直接点击/APK安装"]
+    end
+
+    subgraph D3["鸿蒙设备（HarmonyOS 7）"]
+        HAP["entry-default-signed.hap<br/>免费调试证书 + 设备UDID调试Profile"]
+        HDC["hdc 命令行 / DevEco Studio 调试安装"]
+        HAP --> HDC
+    end
+
+    subgraph SRV["服务器节点：192.0.2.10（Linux + Docker）"]
+        FW["系统防火墙 ufw / 安全组<br/>开放：8080(API HTTP)、8443(可选HTTPS)、22(SSH)<br/>关闭公网：3306 不对外映射"]
+        subgraph DK["Docker 容器网络 express-net（bridge/host）"]
+            API["容器：express-api<br/>镜像 express-hub-api:1.0<br/>端口映射 0.0.0.0:8080 -> 8080"]
+            DB["容器：express-mysql（可选独立部署）<br/>镜像 mysql:8.0 · 端口 127.0.0.1:3306 仅本机"]
+            VOL["数据卷 /var/lib/docker/volumes/mysql_data<br/>+ 每日 mysqldump 备份脚本"]
+        end
+        FW --> API
+        API -->|"Docker 内网或宿主机回环访问"| DB
+        DB --> VOL
+    end
+
+    IPA1 -->|"IP 直连 http://192.0.2.10:8080/api/v1"| FW
+    APK -->|"IP 直连（允许明文或自签HTTPS）"| FW
+    HAP -->|"IP 直连（cleartextTrafficPermitted）"| FW
+    OPS["你的电脑（运维）"] -->|"ssh -L 3307:127.0.0.1:3306 隧道管理数据库"| SRV

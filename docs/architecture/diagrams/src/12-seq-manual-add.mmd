@@ -1,0 +1,29 @@
+sequenceDiagram
+    autonumber
+    actor U as 用户
+    participant M as 统一菜单（菜单→添加快递）
+    participant V as 手动添加单号弹窗（手机本地）
+    participant K as 手机核心/本地库
+    participant API as 远端Docker API
+    participant DB as MySQL 数据库
+
+    U->>M: 点首页「菜单」->「添加快递」
+    M->>V: 打开手动添加单号弹窗
+    U->>V: 输入单号（自动去空格与识别快递公司）
+    U->>V: 选状态（已到驿站/还在路上），填取件码或地点
+    U->>V: 输入新手机号 13712345566（自动提取后四位 5566）
+    U->>V: 点「保存并查看这个包裹」
+    V->>K: 本地校验（长度/取件码/防重复单号）
+    K->>K: 本地 SQLite 插入包裹（source_type=manual, dirty=1）
+    K->>K: 新尾号 5566 并入 phone_profiles（dirty=1）
+    K-->>V: 保存成功返回 client_pkg_id
+    V-->>U: 跳转手动单号详情页（绿条提示已加入列表）
+    Note over K: 后台自动异步上行，不阻塞用户操作
+    K->>API: POST /sync/push（新包裹 + 新尾号备注）
+    API->>DB: 幂等入库 packages / phone_profiles
+    DB-->>K: 返回同步游标，清除 dirty
+    U->>K: 稍后点「我已取件」
+    K->>K: 本地事务移入归档，生成取件记录（dirty=1）
+    K->>API: POST /pickup-records（幂等上报已取件记录）
+    API->>DB: 写入 pickup_records
+    K-->>U: 跳转「已取件」Tab 并置顶展示

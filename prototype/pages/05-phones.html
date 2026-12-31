@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>手机号尾号与备注（自动识别为主） · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="settings"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>返回</span></button></div>
+      <div class="nav-center"><div class="nav-title">尾号与备注（自动汇总）</div></div>
+      <div class="nav-right"></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div class="banner banner-green" style="margin-top:10px;line-height:1.55">
+            <span><b>无需手动配置！</b>包裹上的手机尾号由 App 自动从订单物流里读取，直接用于首页展示、分组和筛选。这里只用来看来源、加备注（谁的手机）、纠正错尾号。</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 16px 4px">
+            <span style="font-size:11.5px;color:#6E6E73;font-weight:600">已自动识别的尾号</span>
+            <button class="tool-btn" data-nav="home-pending-phone" style="font-size:11px">去首页看分组联动 ›</button>
+          </div>
+          <div id="custom-tail-slot"></div>
+          <div id="extra-phone-slot"></div>
+          <template id="extra-phone-tpl">
+        <div class="channel-card" style="border:1.5px solid #86EFAC">
+          <div style="display:flex;align-items:center;gap:11px">
+            <div style="width:58px;height:52px;border-radius:11px;background:#E8F8EE;color:#248A3D;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0">
+              <span style="font-size:9.5px">后四位</span><span style="font-size:21px;font-weight:800" id="new-phone-tail">6688</span>
+            </div>
+            <div style="flex:1">
+              <div style="font-size:14.5px;font-weight:700" id="new-phone-note">家人·爸爸</div>
+              <div style="font-size:11px;color:#248A3D;margin-top:3px">手动补充/纠正（仅存在本机）</div>
+            </div>
+          </div>
+        </div>
+        </template>
+          
+            <div class="channel-card" data-tail-card="8821">
+              <div style="display:flex;align-items:center;gap:11px">
+                <div style="width:58px;height:52px;border-radius:11px;background:#EDF3FC;color:#1D4ED8;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0">
+                  <span style="font-size:9.5px;color:#5B7DB1">后四位</span>
+                  <span style="font-size:21px;font-weight:800;line-height:1.15;letter-spacing:.5px">8821</span>
+                </div>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;align-items:center;gap:6px">
+                    <span style="font-size:14.5px;font-weight:700" data-note-view="8821">我本人（主号）</span>
+                    <button class="mini-copy" data-action="startEditNote" data-tail="8821">改备注</button>
+                  </div>
+                  <div style="font-size:11.5px;color:#6E6E73;margin-top:3px">面单脱敏号 138****8821 · 关联 7 件包裹</div>
+                  <div style="font-size:10.5px;color:#248A3D;margin-top:2px">自动来自：5 个包裹物流面单 + 淘宝账号绑定手机</div>
+                  <div id="note-edit-box-8821" style="display:none;margin-top:6px;gap:6px">
+                    <input class="form-input" style="padding:5px 8px;font-size:12px;flex:1" value="我本人（主号）" id="note-input-8821" placeholder="例如：爱人、妈妈" />
+                    <button class="cc-btn cc-btn-primary" style="height:30px;padding:0 10px" data-action="saveNote" data-tail="8821">保存</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="channel-card" data-tail-card="3609">
+              <div style="display:flex;align-items:center;gap:11px">
+                <div style="width:58px;height:52px;border-radius:11px;background:#EDF3FC;color:#1D4ED8;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0">
+                  <span style="font-size:9.5px;color:#5B7DB1">后四位</span>
+                  <span style="font-size:21px;font-weight:800;line-height:1.15;letter-spacing:.5px">3609</span>
+                </div>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;align-items:center;gap:6px">
+                    <span style="font-size:14.5px;font-weight:700" data-note-view="3609">家人·爱人</span>
+                    <button class="mini-copy" data-action="startEditNote" data-tail="3609">改备注</button>
+                  </div>
+                  <div style="font-size:11.5px;color:#6E6E73;margin-top:3px">面单脱敏号 159****3609 · 关联 5 件包裹</div>
+                  <div style="font-size:10.5px;color:#248A3D;margin-top:2px">自动来自：5 个包裹物流面单</div>
+                  <div id="note-edit-box-3609" style="display:none;margin-top:6px;gap:6px">
+                    <input class="form-input" style="padding:5px 8px;font-size:12px;flex:1" value="家人·爱人" id="note-input-3609" placeholder="例如：爱人、妈妈" />
+                    <button class="cc-btn cc-btn-primary" style="height:30px;padding:0 10px" data-action="saveNote" data-tail="3609">保存</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="channel-card" data-tail-card="1274">
+              <div style="display:flex;align-items:center;gap:11px">
+                <div style="width:58px;height:52px;border-radius:11px;background:#EDF3FC;color:#1D4ED8;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0">
+                  <span style="font-size:9.5px;color:#5B7DB1">后四位</span>
+                  <span style="font-size:21px;font-weight:800;line-height:1.15;letter-spacing:.5px">1274</span>
+                </div>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;align-items:center;gap:6px">
+                    <span style="font-size:14.5px;font-weight:700" data-note-view="1274">家人·妈妈</span>
+                    <button class="mini-copy" data-action="startEditNote" data-tail="1274">改备注</button>
+                  </div>
+                  <div style="font-size:11.5px;color:#6E6E73;margin-top:3px">面单脱敏号 186****1274 · 关联 5 件包裹</div>
+                  <div style="font-size:10.5px;color:#248A3D;margin-top:2px">自动来自：4 个包裹物流面单</div>
+                  <div id="note-edit-box-1274" style="display:none;margin-top:6px;gap:6px">
+                    <input class="form-input" style="padding:5px 8px;font-size:12px;flex:1" value="家人·妈妈" id="note-input-1274" placeholder="例如：爱人、妈妈" />
+                    <button class="cc-btn cc-btn-primary" style="height:30px;padding:0 10px" data-action="saveNote" data-tail="1274">保存</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+
+          <div class="section-label">只出现过一次的陌生尾号（可隐藏）</div>
+          <div class="channel-card" id="stranger-tail-card">
+            <div style="display:flex;align-items:center;gap:10px">
+              <div style="font-size:18px;font-weight:800;color:#6E6E73;background:#F2F2F7;padding:8px 9px;border-radius:9px">5590</div>
+              <div style="flex:1">
+                <div style="font-size:12.5px;font-weight:600">尾号 5590（1 件历史已取件包裹）</div>
+                <div style="font-size:11px;color:#8E8E93;margin-top:2px">疑似帮朋友代买产生 · 不是常用号</div>
+              </div>
+              <button class="cc-btn" style="background:#F2F2F7;color:#6E6E73" data-action="hideStrangerTail">隐藏</button>
+            </div>
+          </div>
+
+          <div style="padding:8px 14px 4px">
+            <button class="btn-block-secondary" data-nav="modal-add-phone">手动补充 / 纠正尾号（隐私号对不上时才用）</button>
+            <div class="text-note" style="margin:8px 4px 0;text-align:center">隐藏或纠正尾号只影响分组标签，不会删掉任何包裹</div>
+          </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+        if (sessionStorage.getItem('extra_phone_added') === '1') {
+          const slot = document.getElementById('extra-phone-slot');
+          const tpl = document.getElementById('extra-phone-tpl');
+          if (slot && tpl) {
+            slot.innerHTML = tpl.innerHTML;
+            const note = sessionStorage.getItem('extra_phone_note') || '家人·爸爸';
+            const tail = sessionStorage.getItem('extra_phone_tail') || '6688';
+            document.getElementById('new-phone-note').textContent = note;
+            document.getElementById('new-phone-tail').textContent = tail;
+          }
+        }
+        // 渲染在「添加单号」里新填入的手机号/尾号
+        try {
+          const ctList = JSON.parse(sessionStorage.getItem('custom_tails_v1') || '[]');
+          const manualItems = getManualItems();
+          const ctBox = document.getElementById('custom-tail-slot');
+          if (ctBox && ctList.length) {
+            ctBox.innerHTML = ctList.map(c => {
+              const cnt = manualItems.filter(m => m.phone_tail === c.tail).length;
+              const note = sessionStorage.getItem('note_' + c.tail) || '手动录入的号码';
+              const t = c.tail;
+              return `<div class="channel-card" style="border:1px solid #BBF7D0">
+                <div style="display:flex;align-items:center;gap:11px">
+                  <div style="width:58px;height:52px;border-radius:11px;background:#E8F8EE;color:#15803D;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0">
+                    <span style="font-size:9.5px">后四位</span><span style="font-size:21px;font-weight:800">${t}</span>
+                  </div>
+                  <div style="flex:1;min-width:0">
+                    <div style="display:flex;align-items:center;gap:6px">
+                      <span style="font-size:14px;font-weight:700" data-note-view="${t}">${note.replace(/[&<>"]/g,'')}</span>
+                      <button class="mini-copy" data-action="startEditNote" data-tail="${t}">改备注</button>
+                    </div>
+                    <div style="font-size:11.5px;color:#6E6E73;margin-top:3px">${c.mask || ('尾号 ' + t)} · 关联手动单号 ${cnt} 件</div>
+                    <div style="font-size:10.5px;color:#248A3D;margin-top:2px">来源：添加单号时手动填入的新手机号</div>
+                    <div id="note-edit-box-${t}" style="display:none;margin-top:6px;gap:6px">
+                      <input class="form-input" style="padding:5px 8px;font-size:12px;flex:1" value="${note.replace(/"/g,'')}" id="note-input-${t}" />
+                      <button class="cc-btn cc-btn-primary" style="height:30px;padding:0 10px" data-action="saveNote" data-tail="${t}">保存</button>
+                    </div>
+                  </div>
+                </div>
+              </div>`;
+            }).join('');
+          }
+        } catch (e) {}
+        document.querySelectorAll('[data-phone-note-for]').forEach(el => {});
+        Object.keys(sessionStorage).forEach(k => {
+          if (k.indexOf('note_') === 0) {
+            const tail = k.substring(5);
+            const v = sessionStorage.getItem(k);
+            const view = document.querySelector('[data-note-view="' + tail + '"]');
+            if (view && v) view.textContent = v;
+          }
+        });
+        window.PAGE_ACTIONS = {
+          startEditNote: function(btn) {
+            const t = btn.dataset.tail;
+            const box = document.getElementById('note-edit-box-' + t);
+            box.style.display = box.style.display === 'none' ? 'flex' : 'none';
+          },
+          saveNote: function(btn) {
+            const t = btn.dataset.tail;
+            const inp = document.getElementById('note-input-' + t);
+            const v = (inp.value || '').trim();
+            if (!v) { toast('备注不能为空，可写“我本人”或“爱人”'); return; }
+            sessionStorage.setItem('note_' + t, v);
+            document.querySelector('[data-note-view="' + t + '"]').textContent = v;
+            document.getElementById('note-edit-box-' + t).style.display = 'none';
+            toast('已保存尾号 ' + t + ' 的备注「' + v + '」，去首页切「手机号 › 地点」可看到分组名同步变化');
+          },
+          hideStrangerTail: function() {
+            document.getElementById('stranger-tail-card').style.display = 'none';
+            toast('已隐藏尾号 5590（包裹本身仍正常显示，只是不单独列作筛选标签）');
+          }
+        };
+        
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

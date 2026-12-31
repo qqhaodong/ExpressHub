@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>快递聚合助手 · iOS 高保真原型（决策评审版 v0.1）</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/shell.css">
+</head>
+<body>
+<div class="shell">
+  <!-- 左侧：原型专用页面导航栏（独立于 App 底部 Tab） -->
+  <aside class="sidebar">
+    <div class="sb-head">
+      <div class="sb-logo-row">
+        <div class="sb-logo">递</div>
+        <div>
+          <div class="sb-title">快递聚合助手 · 原型目录</div>
+          <div class="sb-sub">iOS 决策评审版 v0.1 ｜ 导航 ↔ 页面 一一对应</div>
+        </div>
+      </div>
+      <div class="sb-search-box">
+        <span class="sb-search-icon">🔍</span>
+        <input id="nav-search" type="text" placeholder="搜索页面 / 弹窗 / 功能，如：取件码、Cookie" />
+      </div>
+    </div>
+    <div class="sb-toolbar">
+      <span>5 大分类 · 46 个界面单元</span>
+      <div class="sb-toolbar-btns">
+        <button id="btn-expand-all">全部展开</button>
+        <button id="btn-collapse-all">收起目录</button>
+      </div>
+    </div>
+    <div class="tree-scroll" id="tree-root"></div>
+  </aside>
+
+  <!-- 中间：手机工作画布 -->
+  <main class="workspace">
+    <div class="top-bar">
+      <div class="tb-crumb" id="tb-crumb"></div>
+      <div class="tb-right">
+        <span class="tb-badge" id="tb-state-badge"></span>
+        <button class="tb-btn" id="open-alone">↗ 独立窗口打开本页</button>
+        <a class="tb-btn primary" style="text-decoration:none;display:inline-flex;align-items:center" href="../docs/prd/快递聚合助手-决策性PRD-v0.1.md" target="_blank">查看决策性 PRD</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="device-wrap">
+        <div class="device-bezel">
+          <div class="device-screen">
+            <iframe id="device-iframe" title="iPhone 原型画面"></iframe>
+          </div>
+        </div>
+        <div class="device-caption">iPhone 390 × 844 逻辑分辨率 · 手机内按钮可直接点击，左侧目录会同步高亮</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- 右侧：当前页面说明与状态直达 -->
+  <aside class="inspector">
+    <div class="insp-head">
+      <div class="insp-kind-row">
+        <span class="insp-badge" id="insp-badge">页面</span>
+        <span class="insp-prd" id="insp-prd"></span>
+      </div>
+      <div class="insp-title" id="insp-title"></div>
+    </div>
+    <div class="insp-body">
+      <div class="insp-sec">
+        <div class="insp-sec-title">📌 这个页面干什么</div>
+        <div class="insp-p" id="insp-summary"></div>
+      </div>
+      <div class="insp-sec">
+        <div class="insp-sec-title">🚪 从哪里进来</div>
+        <div class="insp-p" id="insp-entry"></div>
+      </div>
+      <div class="insp-sec">
+        <div class="insp-sec-title">⚙️ 关键交互与业务规则</div>
+        <ul class="insp-ul" id="insp-rules"></ul>
+      </div>
+      <div class="insp-sec">
+        <div class="insp-sec-title">🔗 相关页面 / 状态一键直达（左侧树同步高亮）</div>
+        <div class="rel-list" id="insp-related"></div>
+      </div>
+    </div>
+    <div class="insp-footer">
+      对应页面文件：<span id="insp-file"></span><br>
+      提示：此左侧栏为原型演示目录，不是手机 App 内的功能。
+    </div>
+  </aside>
+</div>
+<script src="assets/js/nav-data.js"></script>
+<script src="assets/js/shell.js"></script>
+</body>
+</html>

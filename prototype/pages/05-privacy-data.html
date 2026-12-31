@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>本地数据与隐私 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="settings"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>返回</span></button></div>
+      <div class="nav-center"><div class="nav-title">本地数据与隐私</div></div>
+      <div class="nav-right"></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div class="section-label">本机存储内容</div>
+          <div class="info-section" style="margin-top:4px">
+            <div class="kv-row"><span class="kv-k">渠道 Cookie 凭证</span><span class="kv-v">存于系统钥匙串 · 不上传、不随 iCloud 备份</span></div>
+            <div class="kv-row"><span class="kv-k">在途 / 待取件快照</span><span class="kv-v">本机 SQLite 数据库（13 件）</span></div>
+            <div class="kv-row"><span class="kv-k">已取件归档记录</span><span class="kv-v">本机数据库（4 条，均为绑定后产生）</span></div>
+          </div>
+
+          <div class="section-label">已取件记录保留时长（超期自动清理）</div>
+          <div class="inset-group" style="margin-top:4px">
+            <div class="cell" data-option-group="keep" data-option="30">
+              <div class="cell-body"><div class="cell-title">保留 30 天</div></div><span class="radio-dot"></span>
+            </div>
+            <div class="cell selected" data-option-group="keep" data-option="90">
+              <div class="cell-body"><div class="cell-title">保留 90 天（推荐）</div></div><span class="radio-dot"></span>
+            </div>
+            <div class="cell" data-option-group="keep" data-option="180">
+              <div class="cell-body"><div class="cell-title">保留 180 天</div></div><span class="radio-dot"></span>
+            </div>
+          </div>
+
+          <div class="section-label">危险操作</div>
+          <div class="inset-group">
+            <div class="cell" data-nav="modal-clear-data" style="justify-content:center">
+              <span style="color:#E0342B;font-weight:700;font-size:14px">清空已取件记录（当前 4 条）</span>
+            </div>
+            <div class="cell" data-nav="channels" style="justify-content:center">
+              <span style="color:#3A3A3C;font-weight:600;font-size:13px">清除渠道 Cookie 与解绑 → 去渠道页操作</span>
+            </div>
+          </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

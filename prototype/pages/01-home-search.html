@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>搜索 / 筛选结果视图 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="home-pending-loc"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button></div>
+      <div class="nav-center"><div class="nav-title">搜索与筛选</div></div>
+      <div class="nav-right"><button class="nav-link-btn" data-nav="modal-filter">筛选</button></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div style="padding:10px 14px 6px">
+            <div class="search-box" style="background:#fff;border:1px solid #D6E8FF">
+              <svg  class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> <input value="丰巢 / 陶瓷" readonly /> <button class="nav-link-btn" data-nav="home-pending-loc">取消</button>
+            </div>
+          </div>
+          <div class="chips-scroll" style="padding-top:2px">
+            <span class="chip active">关键词：丰巢 / 陶瓷 ✕</span>
+            <span class="chip" style="background:#EAF3FF;color:#007AFF;border-color:#BFDBFE" data-nav="modal-filter">渠道：全部 ▾</span>
+            <span class="chip" style="background:#EAF3FF;color:#007AFF;border-color:#BFDBFE" data-nav="modal-filter">尾号：全部 ▾</span>
+          </div>
+          <div class="tool-bar"><span class="summary-text">共找到 <b style="color:#1C1C1E">3</b> 个相关包裹（跨分类汇总）</span><span class="hint-mini">按相关度排序</span></div>
+          <div class="flat-list">
+    <div class="package-card" data-nav="detail-pending" style="--ch-color:#FF5000">
+      <div class="pc-inner">
+        
+        
+      <div class="pc-row1">
+        <span class="ch-badge" style="background:#FFF0E5;color:#FF5000"><span class="ch-mini-ic" style="background:#FF5000;color:#fff">淘</span>淘宝</span>
+        <span class="acct-tag" title="所属渠道账号">小号</span>
+        <span class="pc-courier">圆通速递</span>
+        <span class="pc-spacer"></span>
+        <span class="status-pill st-pending">待取件</span>
+      </div>
+      <div class="pc-title">全棉贡缎四件套 1.8m 床品套件 浅灰色</div>
+    
+        
+      <div class="pc-loc">
+        <svg  class="ic loc-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span class="pc-loc-text">丰巢快递柜（北门架空层）</span>
+        <span class="phone-tail-pill">尾号 3609</span>
+      </div>
+    
+        
+            <div class="pc-code-row">
+              <div class="code-box"><span class="code-label">取件码</span><span class="code-val">F-20917</span></div>
+              <button class="btn-copy" data-copy="F-20917" data-copy-msg="已复制取件码 F-20917"><svg  class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> 复制</button>
+            </div>
+            <div class="pc-sub">柜号 12 · 今日 22:00 后超 18 小时或收费</div>
+            
+        <div class="pc-cat-hint">所属分类：待取件 · 单号 399877</div>
+      </div>
+    </div>
+    
+    <div class="package-card" data-nav="detail-pending" style="--ch-color:#FF5000">
+      <div class="pc-inner">
+        
+        
+      <div class="pc-row1">
+        <span class="ch-badge" style="background:#FFF0E5;color:#FF5000"><span class="ch-mini-ic" style="background:#FF5000;color:#fff">淘</span>淘宝</span>
+        <span class="acct-tag" title="所属渠道账号">主号</span>
+        <span class="pc-courier">中通快递</span>
+        <span class="pc-spacer"></span>
+        <span class="status-pill st-pending">待取件</span>
+      </div>
+      <div class="pc-title">景德镇手作陶瓷马克杯 350ml 奶白色</div>
+    
+        
+      <div class="pc-loc">
+        <svg  class="ic loc-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span class="pc-loc-text">菜鸟驿站（春熙路小区南门）</span>
+        <span class="phone-tail-pill">尾号 8821</span>
+      </div>
+    
+        
+            <div class="pc-code-row">
+              <div class="code-box"><span class="code-label">取件码</span><span class="code-val">8-3-2106</span></div>
+              <button class="btn-copy" data-copy="8-3-2106" data-copy-msg="已复制取件码 8-3-2106"><svg  class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> 复制</button>
+            </div>
+            <div class="pc-sub">已入库 2 小时 · 免费保管中</div>
+            
+        <div class="pc-cat-hint">所属分类：待取件 · 单号 456721</div>
+      </div>
+    </div>
+    
+    <div class="package-card" data-nav="detail-transit" style="--ch-color:#FF5000">
+      <div class="pc-inner">
+        
+        
+      <div class="pc-row1">
+        <span class="ch-badge" style="background:#FFF0E5;color:#FF5000"><span class="ch-mini-ic" style="background:#FF5000;color:#fff">淘</span>淘宝</span>
+        <span class="acct-tag" title="所属渠道账号">小号</span>
+        <span class="pc-courier">中通快递</span>
+        <span class="pc-spacer"></span>
+        <span class="status-pill st-deliver">派送中</span>
+      </div>
+      <div class="pc-title">秋冬加绒连帽卫衣男宽松款 藏青色 L</div>
+    
+        
+      <div class="pc-loc">
+        <svg  class="ic loc-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span class="pc-loc-text"><span class="loc-mini-tag">当前/预计</span>锦江春熙路派送点（派送中）</span>
+        <span class="phone-tail-pill">尾号 3609</span>
+      </div>
+    
+        
+        <div class="pc-eta-row">
+          <span class="eta-badge"><svg  class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg> 派送中 · 预计今天</span>
+          <span class="pc-chevron"><svg  class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+        <div class="pc-sub">快递员派送中，入站后自动生成取件码</div>
+        
+        <div class="pc-cat-hint">所属分类：在途 · 单号 871244</div>
+      </div>
+    </div>
+    </div>
+        </div>
+        <div class="tab-bar"><button class="tab-item active" data-nav="home-pending-loc"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span>快递</span></button><button class="tab-item" data-nav="channels"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="tab-dot"></span></span><span>渠道</span></button><button class="tab-item" data-nav="settings"><span class="tab-icon"><svg  class="ic" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>我的</span></button><div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

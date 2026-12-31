@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>刷新结果汇总页 · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="home-pending-loc"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button></div>
+      <div class="nav-center"><div class="nav-title">同步结果汇总</div><div class="nav-subtitle">8 个账号错峰同步 · 耗时 2.5 秒</div></div>
+      <div class="nav-right"><button class="nav-link-btn" data-nav="modal-refresh-progress">再刷一次</button></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div class="banner banner-blue" style="margin-top:10px">
+            <span><b>多账号隔离生效：</b>「拼多多·小号A」虽然失效了，但拼多多的「主号」「妈妈号」以及另外 4 个渠道全部正常同步；洗衣液已自动归档「已取件」。</span>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-num">+1</div><div class="stat-name">新增包裹</div></div>
+            <div class="stat-box"><div class="stat-num">2</div><div class="stat-name">状态更新</div></div>
+            <div class="stat-box"><div class="stat-num green">1</div><div class="stat-name">移入已取件</div></div>
+            <div class="stat-box"><div class="stat-num red">1</div><div class="stat-name">异常账号</div></div>
+          </div>
+
+          <div class="section-label">8 个已绑账号同步明细（7 正常 / 1 失效）</div>
+          <div class="inset-group" style="padding:0 12px">
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#FF5000">淘</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">淘宝 · 主号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 更新 1 条</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#FF5000">淘</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">淘宝 · 小号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 无变化</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#E1251B">京</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">京东 · 京东主号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 拉取 2 件</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#161823">抖</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">抖音 · 我的号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 新入站 1 件</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#E64A19">16</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">1688 · 采购号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 拉取 2 件</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+            <div class="sync-row" style="padding:9px 2px">
+              <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#E02E24">拼</div>
+              <div style="flex:1"><div style="font-size:12.5px;font-weight:600">拼多多 · 主号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 拉取 2 件（未受小号A影响）</div></div>
+              <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+            </div>
+            
+        <div class="sync-row" style="padding:9px 2px">
+          <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#E02E24">拼</div>
+          <div style="flex:1">
+            <div style="font-size:12.5px;font-weight:600">拼多多 · 小号A <span style="font-size:10.5px;color:#E0342B;font-weight:500">仅此号失效</span></div>
+            <div style="font-size:11px;color:#E0342B;margin-top:1px">Cookie 已过期 · 旧缓存保留，同渠道其他号正常</div>
+          </div>
+          <button class="cc-btn cc-btn-danger-outline" style="height:28px;font-size:11px;padding:0 9px" data-nav="webview-login" data-query="channel=pdd">去重登</button>
+        </div>
+        
+        <div class="sync-row" style="padding:9px 2px">
+          <div class="cc-logo" style="width:32px;height:32px;border-radius:8px;font-size:12px;background:#E02E24">拼</div>
+          <div style="flex:1"><div style="font-size:12.5px;font-weight:600">拼多多 · 妈妈号</div><div style="font-size:11px;color:#248A3D;margin-top:1px">成功 · 拉取 1 件（未受小号A影响）</div></div>
+          <span class="state-icon-ok" style="width:20px;height:20px">✓</span>
+        </div>
+        </div>
+
+          <div style="padding:0 14px;display:flex;flex-direction:column;gap:9px">
+            <button class="btn-block-primary" data-nav="home-refresh-fail-result">完成，返回首页（查看失败账号）</button>
+            <div class="row-btns">
+              <button class="btn-block-secondary" data-nav="home-pending-loc">返回正常首页</button>
+              <button class="btn-block-secondary" data-nav="sync-settings">后台刷新设置</button>
+            </div>
+          </div>
+        </div>
+        <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>

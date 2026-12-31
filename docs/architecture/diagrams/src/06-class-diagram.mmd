@@ -1,0 +1,105 @@
+classDiagram
+    class ChannelKind {
+        <<enumeration>>
+        TAOBAO
+        PDD
+        DOUYIN
+        JD
+        ALI1688
+    }
+
+    class PackageCategory {
+        <<enumeration>>
+        PENDING
+        TRANSIT
+        PICKED
+    }
+
+    class ChannelAdapter {
+        <<interface>>
+        +channelKind() ChannelKind
+        +loginUrl() String
+        +cookieDomains() List~String~
+        +validateCookie(cookie) AuthResult
+        +fetchPackages(session, cookie) List~PackageDTO~
+        +parseDetail(session, trackingNo) PackageDetail
+    }
+
+    class TaoBaoAdapter
+    class PddAdapter
+    class DouyinAdapter
+    class JdAdapter
+    class Ali1688Adapter
+
+    ChannelAdapter <|.. TaoBaoAdapter
+    ChannelAdapter <|.. PddAdapter
+    ChannelAdapter <|.. DouyinAdapter
+    ChannelAdapter <|.. JdAdapter
+    ChannelAdapter <|.. Ali1688Adapter
+
+    class ChannelAccount {
+        +String accountId
+        +ChannelKind channel
+        +String remarkName
+        +String platformUid
+        +String status
+        +DateTime lastSyncAt
+        +isMaxLimitReached() Boolean
+    }
+
+    class Package {
+        +String clientPkgId
+        +String accountId
+        +String trackingNo
+        +PackageCategory category
+        +String pickupCode
+        +String phoneTail
+        +Boolean isBaseline
+        +classify(rawStatus) PackageCategory
+    }
+
+    class PickupRecord {
+        +String clientPkgId
+        +DateTime pickedAt
+        +String pickedSource
+        +String timeSource
+    }
+
+    class AuthService {
+        -CookieVault vault
+        +loginNewAccount(channel, remark) ChannelAccount
+        +getCookie(accountId) String
+        +deleteAccountCookie(accountId)
+    }
+
+    class SyncEngine {
+        -List~ChannelAdapter~ adapters
+        -StorageRepo repo
+        -RemoteApiClient api
+        +refreshAll(trigger) SyncReport
+        +refreshAccount(accountId) AccountResult
+        +markPicked(clientPkgId)
+    }
+
+    class RemoteApiClient {
+        -String baseUrl
+        -String apiKey
+        +pushBatch(payload) PushResult
+        +pullDelta(cursor) PullResult
+        +reportLogs(logs)
+    }
+
+    class StorageRepo {
+        +upsertActive(pkgs)
+        +moveToPicked(pkg, record)
+        +listByCategory(cat) List~Package~
+        +queryDirty() List~ChangeRow~
+    }
+
+    ChannelAccount "1" --> "*" Package : 拥有
+    Package "1" --> "0..1" PickupRecord : 归档产生
+    AuthService --> ChannelAccount : 管理凭证
+    SyncEngine --> ChannelAdapter : 调用解析
+    SyncEngine --> StorageRepo : 读写本地
+    SyncEngine --> RemoteApiClient : 上行/下行记录
+    RemoteApiClient --> Package : 序列化记录

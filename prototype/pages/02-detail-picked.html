@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>包裹详情（已取件记录） · 快递聚合助手原型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+  <div class="ios-screen">
+
+        
+    <div class="status-bar">
+      <span class="sb-time">21:12</span>
+      <div class="dynamic-island"></div>
+      <div class="sb-icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="0.8"/><rect x="4.5" y="5" width="3" height="6" rx="0.8"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2 0 3.8.8 5.1 2l1.4-1.4C12.8 1.1 10.5.2 8 .2S3.2 1.1 1.5 2.8l1.4 1.4c1.3-1.2 3.1-2 5.1-2zm0 3.4c1 0 2 .4 2.7 1.1l1.4-1.4C10.9 4.1 9.5 3.5 8 3.5s-2.9.6-4.1 1.8l1.4 1.4C6 5.9 7 5.6 8 5.6zm0 2.3c.5 0 1 .2 1.3.5L8 10.3 6.7 8.4c.3-.3.8-.5 1.3-.5z"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="17" height="8" rx="1.5" fill="currentColor"/><path d="M23 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".4"/></svg>
+      </div>
+    </div>
+    
+        
+    <div class="nav-bar">
+      <div class="nav-left"><button class="nav-back" data-nav="home-picked"><svg  class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>返回</span></button></div>
+      <div class="nav-center"><div class="nav-title">取件记录详情</div></div>
+      <div class="nav-right"></div>
+    </div>
+    
+        <div class="scroll-area">
+          <div class="banner banner-blue" style="margin-top:10px">
+            <span>这条记录是在本 App 绑定淘宝之后、刷新检测到包裹被取出时自动归档的；绑定前的历史取件不会出现在这里。</span>
+          </div>
+          
+        <div class="pickup-hero-card pickup-hero-picked">
+          <div class="ph-label"><span>已完成取件（绑定后记录）</span><span style="background:rgba(255,255,255,.22);padding:2px 8px;border-radius:10px;font-size:11px">自动识别</span></div>
+          <div style="font-size:26px;font-weight:800;margin:8px 0 8px">今天 18:32 已取件</div>
+          <div class="pickup-hero-loc"><svg  class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 菜鸟驿站（春熙路小区南门） · 尾号 8821</div>
+          <div class="pickup-hero-addr">取件码 6-1-0932 已核销 · 时间口径：平台签收时间</div>
+        </div>
+        
+          
+    <div class="info-section">
+      <div class="info-sec-head"><span>包裹与取件信息</span><span class="ch-badge" style="background:#FFF0E5;color:#FF5000"><span class="ch-mini-ic" style="background:#FF5000;color:#fff">淘</span>淘宝</span></div>
+      <div class="kv-row"><span class="kv-k">商品</span><span class="kv-v" style="max-width:240px">蓝月亮深层洁净洗衣液 3kg 瓶装</span></div>
+      <div class="kv-row"><span class="kv-k">来源店铺</span><span class="kv-v">蓝月亮官方旗舰店</span></div>
+      <div class="kv-row"><span class="kv-k">所属渠道账号</span><span class="kv-v">淘宝（含天猫） · <b style="color:#2B5CAD">主号</b><span style="color:#8E8E93;font-weight:400;font-size:11px">（t***88）</span></span></div>
+      <div class="kv-row"><span class="kv-k">快递单号</span><span class="kv-v" style="font-size:12px">圆通速递 YT8821990012345<button class="mini-copy" data-copy="YT8821990012345" data-copy-msg="已复制完整快递单号">复制</button></span></div>
+      <div class="kv-row"><span class="kv-k">收件手机号</span><span class="kv-v">138****8821 <span class="phone-tail-pill" style="margin-left:4px">尾号 8821</span></span></div>
+      <div class="kv-row"><span class="kv-k">取件/收件地点</span><span class="kv-v" style="max-width:225px">锦江区春熙路小区南门东侧 12 号商铺<button class="mini-copy" data-copy="菜鸟驿站（春熙路小区南门） 锦江区春熙路小区南门东侧 12 号商铺" data-copy-msg="已复制取件地址">复制</button></span></div>
+      <div class="kv-row"><span class="kv-k">取件时间</span><span class="kv-v">2026-12-30 18:32</span></div><div class="kv-row"><span class="kv-k">记录方式</span><span class="kv-v">自动识别（平台签收时间）</span></div>
+    </div>
+    
+          <div class="info-section"><div class="info-sec-head"><span>物流轨迹</span><span style="font-size:11px;color:#8E8E93;font-weight:400">共 2 条节点</span></div><div class="timeline">
+        <div class="tl-item latest">
+          <div class="tl-time">今天 18:32 最新</div>
+          <div class="tl-text">【成都市】包裹已被取出驿站，感谢您的使用（本 App 记录为已取件）</div>
+        </div>
+        
+        <div class="tl-item">
+          <div class="tl-time">今天 10:20 </div>
+          <div class="tl-text">【成都市】到达菜鸟驿站，取件码 6-1-0932</div>
+        </div>
+        </div></div>
+        </div>
+        <div class="bottom-action-bar">
+          <div class="row-btns">
+            <button class="btn-block-secondary" data-nav="home-picked">返回已取件列表</button>
+            <button class="btn-block-primary" data-nav="modal-open-official" data-query="channel=taobao&back=detail-picked">去淘宝核对</button>
+          </div>
+          <div class="home-indicator-wrap"><div class="home-indicator" style="background:#111"></div></div>
+        </div>
+        
+  </div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <script src="../assets/js/page-bridge.js"></script>
+  <script>
+  (function() {
+    try {
+
+    } catch (err) { console.error('[page script]', err); }
+  })();
+  </script>
+</body>
+</html>
